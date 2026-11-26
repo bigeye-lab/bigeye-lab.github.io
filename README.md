@@ -1,16 +1,8 @@
 # 清华大学大眼睛实验室 · BIGEYE Laboratory
 
+**[访问实验室官网](https://bigeye-lab.github.io/)** · [团队成员](https://bigeye-lab.github.io/#/people) · [学术论文](https://bigeye-lab.github.io/#/papers)
+
 这里是清华大学大眼睛实验室的中英文网站源码。网站介绍实验室成员与研究方向，收录学术论文、科研项目、新闻和历年活动照片。读者可以按年份、期刊或会议浏览论文，也可以通过站内搜索查找成员和研究成果。
-
-## 本地预览
-
-网站使用 HTML、CSS 和 JavaScript，无需安装前端依赖或运行构建命令。在仓库根目录启动静态服务器即可预览。
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-在浏览器打开 `http://127.0.0.1:8000/`。各栏目支持直接访问，例如 `/#/people` 和 `/#/papers`。使用 GitHub Pages 部署时，可选取 `main` 分支的根目录作为发布源。
 
 ## 内容维护
 
