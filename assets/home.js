@@ -1,0 +1,135 @@
+'use strict';
+let slideIndex=0, slideTimer, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const acceptedPaper = paper => ['conference','journal'].includes(paper.type) && !/^(arxiv|biorxiv|medrxiv)$/i.test(paper.venue || '');
+const acceptedPapers = chronological(papers.filter(acceptedPaper));
+const features = acceptedPapers.slice(0, SITE.featuredCount || 5);
+const featureTitle = paper => t(paper.zh || paper.title, paper.shortEn || paper.title);
+
+function slidePanel() {
+  const paper = features[slideIndex];
+  if (!paper) return `<h1>${t('大眼睛实验室','BIGEYE Laboratory')}</h1>`;
+  const authors = Array.isArray(paper.authors) ? paper.authors.join(', ') : paper.authors;
+  const artwork = safeURL(paper.figure);
+  return `<div class="research-slide" data-slide="${slideIndex}">
+    ${artwork ? '<img class="figure-ambient" aria-hidden="true" alt="" src="'+artwork+'">' : ''}
+    ${artwork ? `<a class="research-figure" href="${artwork}" target="_blank" rel="noopener" aria-label="${e(t('查看论文原图','Open paper figure'))}"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" fetchpriority="high"></a>` : ''}
+    <div class="research-copy">
+      <div class="research-meta">${e(paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
+      <div class="research-authors">${e(authors)}</div>
+      <h1>${e(featureTitle(paper))}</h1>
+      <p>${e(summary(paper))}</p>
+      <a class="research-link" href="${href('papers',paper.id)}">${t('阅读论文','Explore paper')} ${icon('next')}</a>
+    </div>
+  </div>`;
+}
+function slideControl(direction, edge = false) {
+  const label = direction === 'prev' ? t('上一篇','Previous paper') : t('下一篇','Next paper');
+  return `<button class="${edge ? 'edge-control' : 'dot-control'} ${direction}" data-step="${direction === 'prev' ? -1 : 1}" aria-label="${label}">${edge ? icon(direction) : '<span aria-hidden="true">'+(direction==='prev'?'◀':'▶')+'</span>'}</button>`;
+}
+function slider() {
+  const dots = features.map((paper,i) => `<button class="slide-dot" data-index="${i}" aria-label="${e((i+1)+' / '+features.length+' · '+featureTitle(paper))}" aria-pressed="${i === slideIndex}"><span></span></button>`).join('');
+  return `<section class="hero" aria-label="${t('最新录用论文','Recent accepted publications')}">
+    <div id="slidepanel">${slidePanel()}</div>
+    ${features.length > 1 ? slideControl('prev',true)+slideControl('next',true)+
+      `<div class="dots-wrap"><div class="dot-bar">${slideControl('prev')}${dots}${slideControl('next')}</div><button class="pause-slide" id="pause"></button></div>` : ''}
+  </section>`;
+}
+function setSlide(index) {
+  slideIndex = (index + features.length) % features.length;
+  $('#slidepanel').innerHTML = slidePanel();
+  $$('.slide-dot').forEach((button,i) => button.setAttribute('aria-pressed',String(i === slideIndex)));
+}
+function scheduleSlide() {
+  clearInterval(slideTimer);
+  if (userPaused) return;
+  slideTimer = setInterval(() => {
+    if (!document.hidden && window.scrollY < window.innerHeight && !document.activeElement?.closest('.research-copy,.research-figure')) setSlide(slideIndex+1);
+  },7000);
+}
+function startSlides() {
+  if (features.length < 2) return;
+  const pause = $('#pause');
+  function updatePause() {
+    pause.innerHTML = icon(userPaused ? 'play' : 'pause');
+    pause.setAttribute('aria-label',userPaused ? t('播放轮播','Play slideshow') : t('暂停轮播','Pause slideshow'));
+    scheduleSlide();
+  }
+  $('.hero').onclick = event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    if (button === pause) {userPaused = !userPaused;updatePause();return;}
+    setSlide(button.hasAttribute('data-index') ? Number(button.dataset.index) : slideIndex+Number(button.dataset.step));
+    scheduleSlide();
+  };
+  updatePause();
+}
+function miniCard(section,rows,emptyMessage='') {
+ const label=sectionName(section);
+ const content=rows.length?'<ul>'+rows.join('')+'</ul>':emptyMessage?'<p class="empty-mini">'+e(emptyMessage)+'</p>':'';
+ return `<section class="mini reveal" data-mini="${section}">
+   <div class="mini-top"><h3>${label}</h3><a class="more" href="${href(section)}" aria-label="${e(label+' · '+t('更多','More'))}">${t('更多','More')}</a></div>
+   ${content}
+ </section>`;
+}
+
+let galleryTimer, galleryResize;
+function galleryCarousel() {
+  const photos=albums.flatMap(a=>a.photos.map((_,i)=>albumTile(a,i)));
+  if(!photos.length)return '';
+  // Matching copies on either side allow native touch scrolling through the loop boundary.
+  const copies=photos.map(tile=>tile.replace(/ id="[^"]+"/,' tabindex="-1" aria-hidden="true"')).join('');
+  const control=(step,label)=>`<button class="gallery-arrow" data-gallery-step="${step}" aria-label="${e(label)}"><span aria-hidden="true">${step<0?'◀':'▶'}</span></button>`;
+  return `<div class="gallery-carousel"><div class="gallery-track" data-count="${photos.length}">${copies}${photos.join('')}${copies}</div>${control(-1,t('上一张照片','Previous photo'))}${control(1,t('下一张照片','Next photo'))}</div>`;
+}
+function startGallery() {
+  const frame=$('.gallery-carousel'),track=$('.gallery-track');
+  if(!track)return;
+  const count=Number(track.dataset.count);
+  const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let slideWidth=0, galleryIndex=0;
+  function measure() {
+    slideWidth=track.children[1].offsetLeft-track.children[0].offsetLeft;
+    track.scrollLeft=(count+galleryIndex)*slideWidth;
+  }
+  function normalize() {
+    if(!slideWidth)return;
+    const index=Math.round(track.scrollLeft/slideWidth);
+    galleryIndex=((index%count)+count)%count;
+    if(index<count||index>=count*2) track.scrollLeft=(count+galleryIndex)*slideWidth;
+  }
+  function advance(step) {
+    normalize();
+    const start=Math.round(track.scrollLeft/slideWidth);
+    track.scrollTo({left:(start+step)*slideWidth,behavior:motion.matches?'instant':'smooth'});
+  }
+  measure();
+  galleryResize=new ResizeObserver(measure);
+  galleryResize.observe(track);
+  track.addEventListener('scrollend',normalize);
+  $$('[data-gallery-step]',frame).forEach(button=>button.onclick=()=>advance(Number(button.dataset.galleryStep)));
+  galleryTimer=setInterval(()=>{
+    const box=frame.getBoundingClientRect();
+    if(!motion.matches&&!document.hidden&&!$('#viewer').open&&!frame.matches(':hover,:focus-within')&&box.top<innerHeight&&box.bottom>0)advance(1);
+  },5200);
+}
+
+function home(){
+ const staff=people.filter(p=>['lead','faculty'].includes(p.group));
+ const roster=people.filter(p=>p.group==='phd'||p.group==='masters');
+ const memberRows=roster.map(p=>`<li>${localLink('people',p)}<small>${e(t(...groups[p.group]))}</small></li>`);
+ const entry=(item,section,meta)=>`<li><small>${e(meta)}</small>${localLink(section,item,item.title)}</li>`;
+ const paperRows=acceptedPapers.slice(0,3).map(p=>entry(p,'papers',p.venue+' · '+p.year));
+ const projectRows=chronological(projects).slice(0,4).map(p=>entry(p,'projects',p.reference||t('项目档案','Project archive')));
+ const newsRows=chronological(news).slice(0,10).map(n=>entry(n,'news',stamp(n.date)));
+ return slider()+searchBox()+`<div class="wrap home-overview">
+ <div class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室，由自动化系张长水教授领衔。','Professor Changshui Zhang of the Department of Automation leads BIGEYE at Tsinghua University.')}</p></div>
+ <div class="overview-grid"><div class="minis">
+   ${miniCard('people',memberRows)}
+   ${miniCard('papers',paperRows)}
+   ${miniCard('news',newsRows,t('暂无新闻动态','No news published yet.'))}
+   ${miniCard('projects',projectRows)}
+ </div>
+ <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('核心导师','Faculty mentors')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside></div></div>
+ <section class="home-gallery"><div class="wrap"><div class="split-head">${sectionTitle('影像相册','Lab gallery')}<a class="more" href="#/albums">${t('浏览相册','View gallery')} ${icon('plus')}</a></div>${galleryCarousel()}</div></section>`;
+}
+

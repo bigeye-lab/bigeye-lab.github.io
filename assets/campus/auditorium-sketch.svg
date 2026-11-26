@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" fill="none">
+  <defs>
+    <g id="column">
+      <path d="M-11 0h22v5H-11z M-9 7q-6-4-5 2 2 5 6 1m16 0q5 4 6-1 1-5-5-2 M-8 14l-2 144h20L8 14z M-12 159h24v5h-24z"/>
+      <path d="M-4 17l-2 137m7-137v137m4-137 1 137" stroke-width=".8"/>
+    </g>
+    <g id="arch">
+      <path d="M0 86V27C0-7 43-7 43 27v59z M4 83V28C4 0 39 0 39 28v55z M4 30h35m-18-23v76M8 17l13 13 13-13"/>
+    </g>
+    <g id="wing">
+      <path d="M80 330l118-68 136 22v174L80 472z M74 332l125-75 134 21m-251 61 118-63 135 18 M200 278v182M82 441l117-22 136 1"/>
+      <path d="M98 348l13-6v59l-13 4z M124 336l15-7v63l-15 4z M157 321l18-8v69l-18 5z M219 301l21 2v67l-21-1z M263 307l23 2v66l-23-1z"/>
+    </g>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".2" stop-color="white"/><stop offset=".8" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+    <mask id="edges"><rect width="1000" height="550" fill="url(#fade)"/></mask>
+  </defs>
+  <g stroke="#715778" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" mask="url(#edges)">
+    <use href="#wing"/><use href="#wing" transform="translate(1000) scale(-1 1)"/>
+    <!-- Shallow dome and drum above the projecting temple front. -->
+    <path d="M336 190v-61q-6-1-8-6c31-6 47-37 79-53 26-14 58-23 93-24 39 0 73 9 101 26 28 16 45 43 72 51l-8 7v60 M328 123q172-12 345 0m-337 9q164-10 329 0 M341 141q159-9 318 0"/>
+    <g stroke-width="1.1">
+      <path d="M352 119q47-63 123-71m-84 68q35-54 91-69m-45 67q19-44 51-67m-5 67 10-67m52 67q-10-41-44-67m88 69q-27-50-80-68m118 71q-40-54-104-69"/>
+      <path d="M351 150v30m12-31v23m15-23v14m246-14v15m15-14v23m12-23v30"/>
+    </g>
+    <path d="M298 244l201-111 204 111-6 8H304z M319 239l180-97 181 97z M346 232l153-82 155 82z M305 253h391v16H305z M312 270h377v10H312z"/>
+    <path d="M328 283v161h344V282m-339 14h333m-331 12h328" stroke-width="1"/>
+    <use href="#arch" x="383" y="355"/><use href="#arch" x="478" y="355"/><use href="#arch" x="574" y="355"/>
+    <use href="#column" x="347" y="280"/><use href="#column" x="447" y="280"/><use href="#column" x="553" y="280"/><use href="#column" x="653" y="280"/>
+    <path d="M319 446h362v7H319z M310 454h380v7H310z M299 462h402v7H299z M287 470h426v6H287z M23 479q97-3 246-1m460 0q178-2 252 0"/>
+    <path d="M301 248l193-2m-167 17 266 1m-282 210 192 1M37 484l143-2m556 1 139 2" stroke-width=".8"/>
+  </g>
+</svg>
