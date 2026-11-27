@@ -11,16 +11,28 @@ function footer(){
    <img src="assets/campus/auditorium-level.webp" width="2846" height="603" alt=""></picture>
  </div><div class="wrap"><div class="foot-grid"><div class="foot-brand"><img src="assets/brand/logo-white.svg" alt="BIGEYE"><h2>${t('大眼睛实验室','BIGEYE Laboratory')}</h2><small>${t('北京市清华大学FIT大楼3-120','Room 3-120, FIT Building, Tsinghua University, Beijing')}</small></div><div><h3>${t('联系我们','Contact')}</h3>${contact}<small>${t('有意见反馈可以联系我们。','Contact us with your feedback.')}</small></div><div class="foot-links"><h3>${t('相关链接','Resources')}</h3>${ext('https://www.tsinghua.edu.cn/',t('清华大学','Tsinghua University'))}${SITE.repository?ext(SITE.repository,'GitHub'):'<span>GitHub · '+t('仓库待公开','Repository pending')+'</span>'}<small id="visitor"></small></div></div><div class="copyright">© BIGEYE Laboratory <span>TSINGHUA UNIVERSITY</span></div></div>`;
 }
-function showVisitor(){if($('#visitor'))$('#visitor').textContent=t('累计访客','Total visitors')+'　'+(visitCount!==null?visitCount.toLocaleString():visitFailed?t('暂不可用','Unavailable'):SITE.visitorEndpoint?t('读取中','Loading'):t('尚未接入','Not connected'));}
+function showVisitor(){
+ const el=$('#visitor');
+ if(!el)return;
+ if(location.origin!==SITE.visitorOrigin){el.hidden=true;return;}
+ el.title=t('按日去重的访客数累计值','Sum of daily unique visitors');
+ const value=visitCount!==null?visitCount.toLocaleString():visitFailed?t('暂不可用','Unavailable'):t('读取中','Loading');
+ el.textContent=t('累计访客','Total visitors')+'　'+value;
+}
 async function countVisitor(){
- if(!SITE.visitorEndpoint)return;
+ if(location.origin!==SITE.visitorOrigin)return;
  try{
-  const key='bigeye-visitor';let id=storage.get(key);
-  if(!id){id=crypto.randomUUID();storage.set(key,id);}
-  if(storage.get(key)!==id)throw new Error('Storage unavailable');
-  const res=await fetch(SITE.visitorEndpoint,{method:'POST',headers:{'Content-Type':'text/plain'},body:id,signal:AbortSignal.timeout(6000)});
-  if(!res.ok)throw new Error('Counter unavailable');const {count}=await res.json();if(!Number.isSafeInteger(count)||count<0)throw new Error('Invalid count');visitCount=count;
- }catch{visitFailed=true;}showVisitor();
+  const response=await fetch('https://cdn.busuanzi.cc/api.php',{
+   method:'POST',credentials:'omit',referrerPolicy:'origin',signal:AbortSignal.timeout(8000),
+   body:JSON.stringify({url:SITE.visitorOrigin+'/',referrer:''})
+  });
+  if(!response.ok)throw new Error('Counter unavailable');
+  const data=await response.json();
+  const count=data.busuanzi_site_uv;
+  if(!/^\d+$/.test(String(count))||!Number.isSafeInteger(Number(count)))throw new Error('Invalid count');
+  visitCount=Number(count);
+ }catch{visitFailed=true;}
+ showVisitor();
 }
 function bindChrome(section,id){
  $('#language').onclick=()=>{

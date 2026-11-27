@@ -40,7 +40,7 @@ for (const p of papers) {
   venueMap.get(kind).add(p.venue);
 }
 const checkedVenues = new Map([...venueMap].map(([kind,venues]) => [kind,new Set(['conference','journal'].includes(kind) ? venues : [])]));
-const paperView = {page:1,size:25,kind:null};
+const paperView = {page:1,size:50,kind:null};
 const pageSizes = [25,50,100];
 
 const yearDirectory = {pinned:storage.get('bigeye-all-years')==='1', collapsedAt:null, active:null};
