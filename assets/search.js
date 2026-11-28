@@ -55,9 +55,10 @@ function searchForm(id,value='',compact=false) {
   const label=t('全站搜索','Search the site');
   const prompt=compact?t('搜索','Search'):t('搜索成员、论文、项目…','Search people, papers, projects…');
   return `<form class="${compact?'nav-search':'full-search'}" role="search" data-search-form>
-    <label class="sr" for="${id}">${label}</label><input id="${id}" type="search" value="${e(value)}" autocomplete="off" placeholder="${e(prompt)}">
-    ${compact?'':`<button type="button" data-clear aria-label="${t('清除搜索词','Clear search')}" title="${t('清除搜索词','Clear search')}">${icon('close')}</button>`}
+    <label class="sr" for="${id}">${label}</label><input id="${id}" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${id}-matches" value="${e(value)}" autocomplete="off" placeholder="${e(prompt)}">
+    <button type="button" data-clear${value?'':' hidden'} aria-label="${t('清除搜索词','Clear search')}" title="${t('清除搜索词','Clear search')}">${icon('close')}</button>
     <button type="submit" aria-label="${label}">${icon('search')}</button>
+    <div class="search-matches" role="listbox" id="${id}-matches" aria-label="${t('搜索建议','Search suggestions')}" hidden></div>
   </form>`;
 }
 function searchParams() {
@@ -77,17 +78,71 @@ function searchSection() {
     <p class="result-count" role="status">${e(count)}</p><div id="full-results">${list.slice(first,last).map(searchResult).join('')}</div>
     ${pager(list.length,resultsView,(n,k)=>searchURL(query,n,k))}</div>`;
 }
+function bindSuggestions(form,input) {
+  const menu=$('.search-matches',form);
+  let selected=-1;
+  function close() {
+    selected=-1;
+    menu.hidden=true;
+    input.setAttribute('aria-expanded','false');
+    input.removeAttribute('aria-activedescendant');
+  }
+  function update() {
+    close();
+    if (document.activeElement!==input || !input.value.trim()) return;
+    const matches=searchContent(input.value).slice(0,5);
+    menu.innerHTML=matches.map(({section,item},i)=>
+      `<a class="search-option" id="${menu.id}-${i}" role="option" aria-selected="false" tabindex="-1" href="${href(section,item.id)}"><small>${sectionName(section)}</small><span>${e(itemTitle(item,section))}</span></a>`
+    ).join('');
+    if(matches.length) {
+      menu.hidden=false;
+      input.setAttribute('aria-expanded','true');
+    }
+  }
+  input.oninput=event=>{if(event.isComposing)close();else update();};
+  input.oncompositionend=update;
+  input.onfocus=update;
+  form.addEventListener('focusout',event=>{
+    if(!menu.contains(event.relatedTarget))close();
+  });
+  menu.onclick=close;
+  input.onkeydown=event=>{
+    if(event.isComposing || event.keyCode===229)return;
+    if(event.key==='Escape' && !menu.hidden){event.preventDefault();close();return;}
+    if(event.key==='Enter' && selected>=0){event.preventDefault();menu.children[selected].click();return;}
+    if(event.key!=='ArrowDown' && event.key!=='ArrowUp')return;
+    if(menu.hidden)update();
+    if(menu.hidden)return;
+    event.preventDefault();
+    const options=menu.children;
+    if(selected>=0)options[selected].setAttribute('aria-selected','false');
+    if(event.key==='ArrowDown')selected=(selected+1)%options.length;
+    else selected=(selected<=0?options.length:selected)-1;
+    options[selected].setAttribute('aria-selected','true');
+    input.setAttribute('aria-activedescendant',options[selected].id);
+    options[selected].scrollIntoView({block:'nearest'});
+  };
+  return close;
+}
+document.addEventListener('pointerdown',event=>{
+  const input=document.activeElement;
+  if(input?.matches('[data-search-form] input[role="combobox"]') && input!==event.target &&
+     !input.form.querySelector('.search-matches').contains(event.target))input.blur();
+},true);
 function bindSearchForms() {
   for(const form of $$('[data-search-form]')) {
     const input=$('input',form);
+    const closeSuggestions=bindSuggestions(form,input);
     form.onsubmit=event=>{
       event.preventDefault();
+      closeSuggestions();
       const url=searchURL(input.value.trim());
       if(location.hash===url){window.scrollTo(0,0);$('#page-search')?.focus({preventScroll:true});}
       else location.hash=url;
     };
     const clear=$('[data-clear]',form);
-    if(clear)clear.onclick=()=>{input.value='';input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));};
+    input.addEventListener('input',()=>{clear.hidden=!input.value;});
+    clear.onclick=()=>{input.value='';input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));};
   }
   if($('#full-results'))bindPager(resultsView,(n,k)=>searchURL(resultsView.query,n,k),'#full-results');
 }

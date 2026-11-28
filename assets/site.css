@@ -302,7 +302,7 @@ html {
 #back-top>span:first-child {font-size:1.32rem;line-height:1}
 .back-label {font-size:.7rem;line-height:1.25}
 #back-top:hover {background:#f4eff6}
-#nav .nav-search {display:flex;align-items:center;align-self:center;border:1px solid #d3c9d7;border-radius:3px;width:clamp(88px,8.8vw,148px);height:33px;background:#ffffff80}
+#nav .nav-search {display:flex;align-items:center;align-self:center;border:1px solid #d3c9d7;border-radius:3px;width:clamp(112px,10.6vw,176px);height:33px;background:#ffffff80}
 #nav .nav-search:focus-within, .full-search:focus-within {border-color:#696969}
 [data-search-form] input:focus {outline:none}
 .nav-search input {min-width:0;width:100%;border:0;background:transparent;padding:4px 0 4px 8px;font-size:.88rem}
@@ -313,12 +313,23 @@ html {
 input[type="search"]::-webkit-search-cancel-button {-webkit-appearance:none;display:none}
 .full-search button {height:45px;width:45px;flex:none;display:grid;place-items:center;padding:0}
 .full-search [data-clear] {color:#584b5f}
-.full-search [data-clear] svg {width:23px;height:23px;stroke-width:2}
+[data-search-form] button[hidden] {display:none}
+[data-search-form] button svg {width:1.2em;height:1.2em}
 .full-search button[type="submit"] {border-left:1px solid var(--rule);margin-left:4px}
 .full-search button:hover {background:#f1edf3}
 
 .search-page {max-width:1040px;min-height:38vh;padding-block:40px 65px}
 .search-page .full-search {background:white}
+[data-search-form] {position:relative}
+[data-search-form]:focus-within {z-index:3}
+.search-matches {position:absolute;z-index:3;top:calc(100% + 5px);left:0;width:100%;max-height:min(45vh,24rem);overflow:auto;background:white;border:1px solid var(--rule);border-radius:4px;box-shadow:0 8px 24px #291f321a}
+.nav-search .search-matches {width:min(24rem,82vw)}
+.search-matches .search-option, #nav .search-option {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:.8em;padding:.55rem .8rem;font-size:.94rem;line-height:1.45;white-space:normal}
+.search-option + .search-option {border-top:1px solid var(--rule)}
+.search-option small {color:var(--purple)}
+.search-option span {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+.search-option:hover,.search-option[aria-selected=true] {background:var(--mist);color:var(--purple)}
+@media(max-width:1100px){.nav-search .search-matches {width:min(100%,24rem)}}
 .result-count {font-size:.95rem;color:var(--muted);margin:21px 0 9px}
 #full-results .result {padding:16px 0}
 .result>div {min-width:0;overflow-wrap:anywhere}
