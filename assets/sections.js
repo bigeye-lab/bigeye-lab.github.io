@@ -12,23 +12,24 @@ function peopleSection(){
  const entries=people.filter(p=>p.group===key);
  const faculty=['lead','faculty'].includes(key);
  let inside;
- if(faculty)inside=entries.map(p=>`<article class="person-profile" id="item-${e(p.id)}"><img src="${safeURL(p.photo)}" alt="${e(name(p))}"><div><div class="kicker">${e(lang==='zh'?p.en:p.name)}</div><h3>${personName(p)}</h3><p class="role">${e(t(p.title,p.titleEn))}</p><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))} · ${e(t(p.labRole,p.labRoleEn))}</div><p>${e(t(p.focus,p.focusEn))}</p><div class="email-line">${mail(p.email)}</div></div></article>`).join('');
+ if(faculty)inside=entries.map(p=>`<article class="person-profile" id="item-${e(p.id)}"><img src="${safeURL(p.photo)}" alt="${e(name(p))}"><div><div class="kicker">${e(lang==='zh'?p.en:p.name)}</div><h3>${personName(p)}</h3><p class="role">${e(t(p.title,p.titleEn))}</p><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p><div class="email-line">${mail(p.email)}</div></div></article>`).join('');
  else {
   const alumni=key.endsWith('Alumni'),intern=key==='intern';
   const degreeAlumni=key==='phdAlumni'||key==='mastersAlumni';
   const timeHeading=degreeAlumni?t('毕业时间','Graduation year'):alumni?t('在站时间','Postdoctoral period'):t('入学年份','Year admitted');
   const yearNote=t('优先采用毕业记录或就读结束年份；仅有学位论文记录时采用答辩年份。','Based on graduation or study end dates. The defense year is used when only a thesis record is available.');
-  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('邮箱','Email'),t('主页','Website')]:[t('姓名','Name'),timeHeading,t('邮箱','Email'),...(alumni?[t('去向','Destination')]:[])];
+  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('邮箱','Email'),t('主页','Website')]:[t('姓名','Name'),timeHeading,t('邮箱','Email'),...(alumni?[t('代表性经历','Selected career highlights')]:[])];
   function row(p){
    const period=degreeAlumni?graduationYear(p):p.period||'—';
    const defenseRecord=p.degreeHistory?.find(d=>d.defenseDate===p.defenseDate);
    const when=alumni&&defenseRecord?.source?ext(defenseRecord.source,period,'degree-record'):e(period);
    const person=personName(p);
    const school=[t(p.school,p.schoolEn||p.school),t(p.college,p.collegeEn||p.college)].filter(Boolean).join(' / ');
-   const data=intern?[person,e(period),e(t(p.grade,p.gradeEn||p.grade)||'—'),e(school||'—'),mail(p.email),ext(p.url,t('主页','Website'))||'—']:[person,when,mail(p.email),...(alumni?[e(t(p.destination,p.destinationEn||p.destination)||'—')]:[])];
+   const highlight=referencedText(p.destinationSource,t(p.destination,p.destinationEn||p.destination)||'—','degree-record');
+   const data=intern?[person,e(period),e(t(p.grade,p.gradeEn||p.grade)||'—'),e(school||'—'),mail(p.email),ext(p.url,t('主页','Website'))||'—']:[person,when,mail(p.email),...(alumni?[highlight]:[])];
    return `<tr id="item-${e(p.id)}">${data.map(d=>'<td>'+d+'</td>').join('')}</tr>`;
   }
-  inside=`<div class="table-scroll"><table><thead><tr>${heads.map(h=>'<th scope="col"'+(degreeAlumni&&h===timeHeading?' title="'+e(yearNote)+'"':'')+'>'+h+'</th>').join('')}</tr></thead><tbody>${entries.map(row).join('')}</tbody></table></div>${entries.length?'':'<p class="empty">'+t('成员资料整理中。','Member details are being compiled.')+'</p>'}`;
+  inside=`<div class="table-scroll"><table${alumni?' class="alumni-table"':''}><thead><tr>${heads.map(h=>'<th scope="col"'+(degreeAlumni&&h===timeHeading?' title="'+e(yearNote)+'"':'')+'>'+h+'</th>').join('')}</tr></thead><tbody>${entries.map(row).join('')}</tbody></table></div>${entries.length?'':'<p class="empty">'+t('成员资料整理中。','Member details are being compiled.')+'</p>'}`;
  }
  return `<section id="item-${key}" data-directory-id="${key}" class="group"><h2>${e(label)}</h2>${inside}</section>`;
  }).join('')}</div></div>`;
@@ -214,5 +215,57 @@ function showAlbum(album,index=0) {
   $('#close-view').onclick=()=>dialog.close();
   dialog.onclick=event=>{if(event.target===dialog)dialog.close();};
 }
-function newsSection(){return heading('news')+`<div class="wrap news-list">${chronological(news).map(n=>`<article class="paper" id="item-${e(n.id)}"><small>${e(stamp(n.date))}</small><h2>${e(itemTitle(n,'news'))}</h2><p>${e(summary(n))}</p>${ext(n.url,t('阅读全文','Read story'),'source-link')}</article>`).join('')}</div>`;}
+function newsDate(date) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return stamp(date);
+  return new Intl.DateTimeFormat(t('zh-CN','en'), {
+    dateStyle: 'long', timeZone: 'UTC'
+  }).format(new Date(date+'T00:00:00Z'));
+}
 
+function newsParagraph(value) {
+  // Only the inline links are markup. Escape all prose and validate each URL.
+  let html='', last=0;
+  for(const match of value.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)) {
+    const [,label,url]=match;
+    html+=e(value.slice(last,match.index));
+    html+=referencedText(url,label);
+    last=match.index+match[0].length;
+  }
+  return '<p class="reveal">'+html+e(value.slice(last))+'</p>';
+}
+
+function newsSection(id) {
+  const ordered=chronological(news);
+  const index=ordered.findIndex(n=>n.id===id);
+  if(index<0) {
+    return heading('news')+`<div class="wrap archive-content news-list">
+      ${ordered.map(n=>`<article class="news-row reveal">
+        <a class="news-hit" href="${href('news',n.id)}">
+          <span class="project-glyph" aria-hidden="true"></span>
+          <time datetime="${e(n.date)}">${e(newsDate(n.date))}</time>
+          <h2>${e(itemTitle(n,'news'))}</h2>
+        </a>
+      </article>`).join('')}
+    </div>`;
+  }
+  const story=ordered[index];
+  const nearby=(label,n)=>`<p><span>${label}</span> ${n?localLink('news',n):t('暂无','None')}</p>`;
+  return `<div class="news-page"><div class="wrap news-layout">
+    <nav class="story-nav reveal" aria-label="${t('文章导航','Article navigation')}">
+      <a class="news-back" href="#/news">${icon('back')}<span>${t('返回新闻动态','Back to news')}</span></a>
+      ${nearby(t('上一篇','Previous'),ordered[index+1])}
+      ${nearby(t('下一篇','Next'),ordered[index-1])}
+    </nav>
+    <article class="news-story">
+      <header class="story-head reveal"><h1>${e(itemTitle(story,'news'))}</h1>
+        <time datetime="${e(story.date)}">${e(newsDate(story.date))}</time>
+      </header>
+      <div class="story-text">${(story.paragraphs||[[story.summary,story.summaryEn||story.summary]]).map(p=>newsParagraph(t(...p)||'')).join('')}</div>
+      ${story.url?ext(story.url,t('原文','Original article'),'source-link'):''}
+      <footer class="story-signature reveal">
+        ${story.author?'<p>'+t('撰稿','Written by')+'　'+e(t(...story.author))+'</p>':''}
+        ${story.reviewersPending?'<p>'+t('拟请审核','Review pending')+'　'+e(t(...story.reviewersPending))+'</p>':''}
+      </footer>
+    </article>
+  </div></div>`;
+}

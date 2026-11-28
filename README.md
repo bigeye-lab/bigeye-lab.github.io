@@ -9,7 +9,7 @@
 | 文件或目录 | 用途 |
 | --- | --- |
 | `index.html` | 中英文网站的共用入口 |
-| `data/people.js`、`data/alumni.js` | 导师、在读学生、实习生和校友名录 |
+| `data/people.js`、`data/alumni.js` | 导师、在读学生、访问学生和校友名录 |
 | `data/papers.js` | 论文题目、作者、发表时间、出版物、原文和项目链接 |
 | `data/archive.js` | 科研项目和影像相册 |
 | `data/settings.js` | 新闻、首页轮播数量、仓库链接和参与访客统计的官网域名 |

@@ -15,8 +15,8 @@ const sectionEntries=Object.entries(dict).filter(([key])=>key!=='search').map(([
 });
 const searchIndex=sectionEntries.concat(Object.entries(allContent).flatMap(([section,items])=>items.map(item=>{
  const labels=[item.title,item.zh,item.shortEn,item.en,item.name].filter(Boolean).join(' ');
- const extra=[item.summary,item.summaryEn,item.focus,item.focusEn,item.authors,item.venue,item.date,item.year,item.reference,item.titleEn,item.email,item.period,item.destination,item.destinationEn,item.school,item.college,item.grade,
-   item.phone,item.graduation,item.defenseYear,...(item.degreeHistory||[]).flatMap(d=>[d.degree,d.thesis,d.advisor]),item.affiliation,item.affiliationEn,item.labRole,item.labRoleEn,...(groups[item.group]||[]),...(types[item.type]||[]),...(item.photos||[]).flatMap(p=>[p.caption,p.en]),...dict[section]].filter(Boolean).join(' ');
+ const extra=[item.summary,item.summaryEn,...(item.paragraphs||[]).flat(),item.focus,item.focusEn,item.authors,item.venue,item.date,item.year,item.reference,item.titleEn,item.email,item.period,item.destination,item.destinationEn,item.school,item.college,item.grade,
+   item.phone,item.graduation,item.defenseYear,...(item.degreeHistory||[]).flatMap(d=>[d.degree,d.thesis,d.advisor]),item.affiliation,item.affiliationEn,...(groups[item.group]||[]),...(types[item.type]||[]),...(item.photos||[]).flatMap(p=>[p.caption,p.en]),...dict[section]].filter(Boolean).join(' ');
  const body=searchable(labels+' '+extra);
  return {section,item,label:searchable(labels),body,words:body.match(/[a-z0-9]+/g)||[]};
 })));

@@ -113,23 +113,71 @@ function startGallery() {
   },5200);
 }
 
+function partnerSection() {
+  const marks=window.PARTNERS.map(p=>`<li>
+    <a href="${safeURL(p.url)}" target="_blank" rel="noopener noreferrer">
+      <img src="assets/partners/${e(p.mark)}" alt="${e(t(...p.name))}" loading="lazy">
+    </a>
+  </li>`).join('');
+  return `<section class="wrap partners reveal" id="item-partners">
+    ${sectionTitle('合作单位','Collaborating institutions')}
+    <ul class="partner-marks">${marks}</ul>
+  </section>`;
+}
+
 function home(){
  const staff=people.filter(p=>['lead','faculty'].includes(p.group));
  const roster=people.filter(p=>p.group==='phd'||p.group==='masters');
  const memberRows=roster.map(p=>`<li>${localLink('people',p)}<small>${e(t(...groups[p.group]))}</small></li>`);
- const entry=(item,section,meta)=>`<li><small>${e(meta)}</small>${localLink(section,item,item.title)}</li>`;
+ const entry=(item,section,meta)=>`<li><small>${e(meta)}</small>${localLink(section,item)}</li>`;
  const paperRows=acceptedPapers.slice(0,3).map(p=>entry(p,'papers',p.venue+' · '+p.year));
- const projectRows=chronological(projects).slice(0,4).map(p=>entry(p,'projects',p.reference||t('项目档案','Project archive')));
+ const projectRows=chronological(projects).slice(0,4).map(p=>entry(p,'projects',p.date||p.reference||t('项目档案','Project archive')));
  const newsRows=chronological(news).slice(0,10).map(n=>entry(n,'news',stamp(n.date)));
  return slider()+searchBox()+`<div class="wrap home-overview">
- <div class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室，由自动化系张长水教授领衔。','Professor Changshui Zhang of the Department of Automation leads BIGEYE at Tsinghua University.')}</p></div>
- <div class="overview-grid"><div class="minis">
+ <div id="item-overview" class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室，由自动化系张长水教授领衔。','Professor Changshui Zhang of the Department of Automation leads BIGEYE at Tsinghua University.')}</p></div>
+ ${historyTimeline()}
+ <div class="overview-grid" id="item-overview-cards">
+ <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('核心导师','Faculty mentors')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside>
+ <div class="minis">
    ${miniCard('people',memberRows)}
    ${miniCard('papers',paperRows)}
    ${miniCard('news',newsRows,t('暂无新闻动态','No news published yet.'))}
    ${miniCard('projects',projectRows)}
- </div>
- <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('核心导师','Faculty mentors')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside></div></div>
+ </div></div></div>
+ ${partnerSection()}
  <section class="home-gallery"><div class="wrap"><div class="split-head">${sectionTitle('影像相册','Lab gallery')}<a class="more" href="#/albums">${t('浏览相册','View gallery')} ${icon('plus')}</a></div>${galleryCarousel()}</div></section>`;
 }
 
+
+function historyTimeline() {
+  const milestones = window.MILESTONES;
+  if (!milestones.length) return '';
+  const columnWidth = 920 / milestones.length; // The year columns fill 92% of the artboard.
+  const markerX = index => (index + .5) * columnWidth;
+  const lastX = markerX(milestones.length - 1);
+  const peakX = 927;
+  const rise = 86;
+  const heightAt = x => rise * (1 - (x / lastX) ** 2);
+  // Both strokes and the year markers follow the same quadratic. The join has a continuous tangent.
+  function arc(from, to) {
+    const controlX = (from + to) / 2;
+    const controlY = rise * (1 - from * to / lastX ** 2);
+    return `M${from} ${heightAt(from)} Q${controlX} ${controlY} ${to} ${heightAt(to)}`;
+  }
+  return `<section class="lab-history" aria-labelledby="history-heading">
+    <h3 id="history-heading" class="reveal">${t('实验室大事记','Lab milestones')}</h3>
+    <div class="history-window" role="region" aria-labelledby="history-heading" tabindex="0">
+      <div class="history-artboard">
+        <svg class="history-path" viewBox="0 -36 1000 132" preserveAspectRatio="none" aria-hidden="true">
+          <path class="history-line" d="${arc(12, lastX)}"/>
+          <path class="history-ascent" d="${arc(lastX, peakX)}"/>
+        </svg>
+        <ol style="--columns:${milestones.length}">${milestones.map(({year, title, detail, url},i) => `<li style="--step:${i}; --offset:${heightAt(markerX(i))}px">
+          <span class="milestone-year">${e(year)}</span>
+          <h4>${referencedText(url,t(...title))}</h4>
+          <p>${e(t(...detail))}</p>
+        </li>`).join('')}</ol>
+      </div>
+    </div>
+  </section>`;
+}

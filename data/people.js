@@ -17,8 +17,6 @@ window.PEOPLE = [
     "source": "https://www.au.tsinghua.edu.cn/info/1110/1575.htm",
     "affiliation": "清华大学自动化系",
     "affiliationEn": "Department of Automation, Tsinghua University",
-    "labRole": "领衔清华大学本部团队",
-    "labRoleEn": "Leads the team at Tsinghua’s Beijing campus",
     "roleSource": "实验室提供"
   },
   {
@@ -38,8 +36,6 @@ window.PEOPLE = [
     "source": "https://sencui-thu.github.io/zh.html",
     "affiliation": "清华大学深圳国际研究生院",
     "affiliationEn": "Tsinghua Shenzhen International Graduate School",
-    "labRole": "负责深圳团队的科研指导",
-    "labRoleEn": "Directs research supervision for the Shenzhen team",
     "roleSource": "实验室提供"
   },
   {

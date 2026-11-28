@@ -1,4 +1,75 @@
 // Dates may use YYYY, YYYY-MM, or YYYY-MM-DD. Use public announcement dates for ordering.
 window.SITE = { featuredCount: 5, repository: "https://github.com/bigeye-lab/bigeye-lab.github.io", visitorOrigin: "https://bigeye-lab.github.io" };
-// News entries use id, title, en, date, summary, summaryEn, image, video (optional), url.
-window.NEWS = [];
+
+// Local copies of institution marks keep the homepage independent of external image hosts.
+window.PARTNERS = [
+  {mark: "baai.png", name: ["北京智源人工智能研究院", "Beijing Academy of Artificial Intelligence"], url: "https://www.baai.ac.cn/"},
+  {mark: "bigai.png", name: ["北京通用人工智能研究院", "Beijing Institute for General Artificial Intelligence"], url: "https://www.bigai.ai/"},
+  {mark: "shlab.png", name: ["上海人工智能实验室", "Shanghai Artificial Intelligence Laboratory"], url: "https://www.shlab.org.cn/"},
+  {mark: "iiis.png", name: ["清华大学交叉信息研究院", "Institute for Interdisciplinary Information Sciences, Tsinghua University"], url: "https://iiis.tsinghua.edu.cn/"},
+  {mark: "collegeai.png", name: ["清华大学人工智能学院", "College of AI, Tsinghua University"], url: "https://collegeai.tsinghua.edu.cn/"},
+  {mark: "riken.svg", name: ["日本理化学研究所", "RIKEN"], url: "https://www.riken.jp/"},
+  {mark: "slai.png", name: ["深圳河套学院", "Shenzhen Loop Area Institute"], url: "https://www.slai.edu.cn/"}
+];
+
+window.MILESTONES = [
+  {
+    year: "1992", title: ["张长水留校任教", "Zhang joins the faculty"],
+    detail: ["7 月获清华大学博士学位，\n同月留校，在自动化系任讲师。", "After his doctorate in July,\nZhang joined as a lecturer."],
+    url: "https://bigeye.au.tsinghua.edu.cn/Introduction.html"
+  },
+  {
+    year: "1996", title: ["最早可查的硕士论文答辩", "Earliest recorded master’s defense"],
+    detail: ["宋扬、贾玮在张长水指导下，\n研究人脸图像压缩与人脸检测。", "Yang Song and Wei Jia studied\nface compression and detection."],
+    url: "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=191006"
+  },
+  {
+    year: "2011", title: ["全国优秀博士学位论文", "National dissertation award"],
+    detail: ["张长水指导的博士生王飞，\n以图上半监督学习研究获奖。", "Fei Wang won for his work on\nsemi-supervised graph learning."],
+    url: "https://www.tsinghua.org.cn/info/1012/3078.htm"
+  },
+  {
+    year: "2018", title: ["当选 IEEE Fellow", "IEEE Fellow, Class of 2018"],
+    detail: ["张长水因在信号处理中应用\n半监督学习而当选 IEEE 会士。", "Zhang applied semi-supervised\nlearning to signal processing."],
+    url: "https://www.rd.tsinghua.edu.cn/info/1054/1497.htm"
+  },
+  {
+    year: "2026", title: ["在深圳延续研究", "Research in Shenzhen"],
+    detail: ["崔森受聘为深研院助理研究员，\n指导世界模型与具身智能研究。", "Sen Cui joined Tsinghua SIGS\nto guide work on embodied AI."],
+    url: "#/news/website-renewal"
+  }
+];
+
+// News paragraphs support links in the form [label](URL).
+window.NEWS = [{
+  id: "website-renewal",
+  title: "大眼睛实验室主页改版",
+  en: "The BIGEYE website has been redesigned",
+  date: "2026-11-27",
+  summary: "实验室主页改版，旧站继续开放。",
+  summaryEn: "The redesigned lab website is ready. The original site remains available.",
+  author: ["刘翔", "Xiang Liu"],
+  reviewersPending: ["崔森、张长水", "Sen Cui and Changshui Zhang"],
+  paragraphs: [
+    [
+      "11 月 27 日，清华大学大眼睛实验室新版主页发布。网站更新了师生名录和论文目录，并收录了历年学术交流与集体活动的照片。早期项目资料仍可在[实验室旧主页](https://bigeye.au.tsinghua.edu.cn/index.html)查阅。",
+      "Tsinghua University’s BIGEYE Laboratory released its redesigned website on 27 November. The site includes updated directories of people and publications, along with photographs from workshops and lab gatherings. The [original website](https://bigeye.au.tsinghua.edu.cn/index.html) remains available for records of earlier projects."
+    ],
+    [
+      "大眼睛实验室隶属于[清华大学自动化系信息处理研究所](https://www.au.tsinghua.edu.cn/info/1013/1010.htm)，早年是智能技术与系统国家重点实验室在自动化系的组成部分。1992 年，张长水在清华大学获得博士学位后留校任教。1996 年，宋扬和贾玮在他指导下完成硕士论文，分别研究人脸图像压缩和人脸检测与定位。两篇论文是目前可查的实验室最早的硕士答辩记录。",
+      "BIGEYE is part of the [Institute of Information Processing in Tsinghua’s Department of Automation](https://www.au.tsinghua.edu.cn/info/1013/1010.htm). In its early years, the lab belonged to the department’s branch of the State Key Laboratory of Intelligent Technology and Systems. Changshui Zhang joined the faculty after earning his doctorate at Tsinghua in 1992. The earliest master’s theses identified in the lab’s records date to 1996. Under Zhang’s supervision, Yang Song studied face image compression and Wei Jia studied face detection and localization."
+    ],
+    [
+      "此后，半监督学习逐渐成为实验室的研究方向之一，关注如何结合少量标注数据和大量未标注数据训练模型。2011 年，张长水指导王飞完成的《图上的半监督学习算法研究》入选全国优秀博士学位论文。张长水因将半监督学习方法用于信号处理而当选 [2018 年度 IEEE 会士](https://www.rd.tsinghua.edu.cn/info/1054/1497.htm)，当时任信息处理研究所所长。近年来，团队也开展了小样本学习、因果学习与大模型推理研究。",
+      "The lab later began studying semi-supervised learning, which uses a small set of labelled examples alongside a larger set of unlabelled data. In 2011, Fei Wang received a national doctoral dissertation award for his work on graph-based semi-supervised learning under Zhang’s supervision. Zhang was serving as director of the Institute of Information Processing when he was named an [IEEE Fellow in the Class of 2018](https://www.rd.tsinghua.edu.cn/info/1054/1497.htm) for contributions to semi-supervised learning in signal processing. Recent research also covers few-shot learning, causal learning and reasoning in large models."
+    ],
+    [
+      "[崔森](https://sencui-thu.github.io/zh.html)于 2024 年在张长水指导下获得博士学位，随后以水木学者身份在清华继续从事研究。2026 年，他受聘为清华大学深圳国际研究生院助理研究员，负责实验室在深圳的科研指导。深圳团队是大眼睛实验室的核心组成部分，与北京团队共同开展世界模型与具身智能研究。崔森也与清华大学交叉信息研究院、清华大学人工智能学院、北京智源人工智能研究院、北京通用人工智能研究院等机构的研究人员开展合作。",
+      "[Sen Cui](https://sencui-thu.github.io/) earned his doctorate under Zhang in 2024 and continued his research at Tsinghua as a Shuimu Scholar. In 2026, he joined Tsinghua Shenzhen International Graduate School as an assistant researcher. He leads research supervision in Shenzhen. The Shenzhen team is an integral part of BIGEYE and works with the Beijing team on world models and embodied AI. Among Cui’s collaborators are researchers at Tsinghua’s Institute for Interdisciplinary Information Sciences and College of AI, the Beijing Academy of Artificial Intelligence, and the Beijing Institute for General Artificial Intelligence."
+    ],
+    [
+      "截至 2026 年 11 月，新版[校友名录](#/people/alumni)收录了 54 位硕士毕业生、51 位博士毕业生和 6 位出站博士后的资料。在实验室先后取得硕士、博士学位的校友按最高学位统计。[论文目录](#/papers)共收录 449 条期刊和会议论文记录。",
+      "As of November 2026, the [alumni directory](#/people/alumni) lists 54 master’s graduates, 51 doctoral graduates and six former postdoctoral researchers. Alumni who earned both degrees in the lab are counted once, under their higher degree. The [publication catalogue](#/papers) contains 449 journal and conference records."
+    ]
+  ]
+}];

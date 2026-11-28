@@ -2,6 +2,12 @@
 window.ARCHIVE = {
   "projects": [
     {
+      "id": "trustworthy-embodied-world-models",
+      "title": "可信世界模型驱动通用具身自进化研究",
+      "en": "Trustworthy World Models for Self-Evolution in General-Purpose Embodied AI",
+      "date": "2026"
+    },
+    {
       "id": "biometrics",
       "title": "生物特征识别核心技术与关键问题研究",
       "en": "Core technologies and research questions in biometric recognition",

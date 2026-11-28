@@ -18,11 +18,12 @@ const groups = {
   phd:['博士研究生','Doctoral students'], masters:['硕士研究生','Master’s students'],
   postdocAlumni:['出站博士后','Former postdoctoral researchers'],
   phdAlumni:['毕业博士生','Doctoral alumni'], mastersAlumni:['毕业硕士生','Master’s alumni'],
-  intern:['实习生','Research interns']
+  intern:['访问学生','Visiting students']
 };
 const types={conference:['会议','Conferences'], journal:['期刊','Journals'],preprint:['预印本','Preprints'],other:['其他','Other']};
 const icons={
  search:'<circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/>',
+ back:'<path d="M21 12H3m8-8-8 8 8 8"/>',
  plus:'<path d="M12 5v14M5 12h14"/>',menu:'<path d="M3 6h18M3 12h18M3 18h18"/>',
  next:'<path d="m9 5 7 7-7 7"/>',prev:'<path d="m15 5-7 7 7 7"/>',down:'<path d="m6 9 6 6 6-6"/>',
  pause:'<path d="M8.5 5v14M15.5 5v14" stroke-width="3"/>',play:'<path d="m8 5 10 7-10 7z"/>',
@@ -42,12 +43,16 @@ const safeURL = value => {
   return /^(?:https?:\/\/|mailto:|tel:|assets\/|#\/)/i.test(s) ? e(s) : '';
 };
 const ext=(url,label,cls='')=>safeURL(url)?`<a class="${cls}" href="${safeURL(url)}" target="_blank" rel="noopener noreferrer">${e(label)}</a>`:'';
+function referencedText(url,label,cls='') {
+  if(url?.startsWith('#/')) return '<a class="'+e(cls)+'" href="'+safeURL(url)+'">'+e(label)+'</a>';
+  return ext(url,label,cls)||e(label);
+}
 const personName=p=>p.url?ext(p.url,name(p),'name-link'):e(name(p));
 const mail=value=>value?`<a href="mailto:${e(value)}">${e(value)}</a>`:'—';
 function stamp(date) { return String(date||'').replaceAll('-','.'); }
 function chronological(list){return [...list].sort((a,b)=>String(b.date||b.year||'').localeCompare(String(a.date||a.year||'')));}
 function heading(section,description=''){
-  return `<div class="page-head"><div class="wrap"><div class="kicker"><i></i>BIGEYE LAB &nbsp; / &nbsp; ${e(dict[section][1].toUpperCase())}</div><h1>${e(sectionName(section))}</h1>${description?'<p>'+e(description)+'</p>':''}</div></div>`;
+  return `<div class="page-head"><div class="wrap${section==='news'?' reveal':''}"><div class="kicker"><i></i>BIGEYE LAB &nbsp; / &nbsp; ${e(dict[section][1].toUpperCase())}</div><h1>${e(sectionName(section))}</h1>${description?'<p>'+e(description)+'</p>':''}</div></div>`;
 }
 function localLink(section,item,label){return `<a href="${href(section,item.id)}">${e(label||itemTitle(item,section))}</a>`;}
 function sectionTitle(zh,en){return `<div class="section-name"><h2>${e(t(zh,en))}</h2>${lang==='zh'?'<small>'+e(en)+'</small>':''}</div>`;}
