@@ -1,5 +1,5 @@
 'use strict';
-let slideIndex=0, slideTimer, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let heroRibbons, slideIndex=0, slideTimer, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const acceptedPaper = paper => ['conference','journal'].includes(paper.type) && !/^(arxiv|biorxiv|medrxiv)$/i.test(paper.venue || '');
 const acceptedPapers = chronological(papers.filter(acceptedPaper));
 const features = acceptedPapers.slice(0, SITE.featuredCount || 5);
@@ -29,6 +29,7 @@ function slideControl(direction, edge = false) {
 function slider() {
   const dots = features.map((paper,i) => `<button class="slide-dot" data-index="${i}" aria-label="${e((i+1)+' / '+features.length+' · '+featureTitle(paper))}" aria-pressed="${i === slideIndex}"><span></span></button>`).join('');
   return `<section class="hero" aria-label="${t('最新录用论文','Recent accepted publications')}">
+    <canvas class="hero-ribbons" aria-hidden="true"></canvas>
     <div id="slidepanel">${slidePanel()}</div>
     ${features.length > 1 ? slideControl('prev',true)+slideControl('next',true)+
       `<div class="dots-wrap"><div class="dot-bar">${slideControl('prev')}${dots}${slideControl('next')}</div><button class="pause-slide" id="pause"></button></div>` : ''}
@@ -47,9 +48,11 @@ function scheduleSlide() {
   },7000);
 }
 function startSlides() {
+  heroRibbons = mountHeroRibbons($('.hero'), userPaused);
   if (features.length < 2) return;
   const pause = $('#pause');
   function updatePause() {
+    heroRibbons?.setPaused(userPaused);
     pause.innerHTML = icon(userPaused ? 'play' : 'pause');
     pause.setAttribute('aria-label',userPaused ? t('播放轮播','Play slideshow') : t('暂停轮播','Pause slideshow'));
     scheduleSlide();
@@ -119,7 +122,7 @@ function partnerSection() {
       <img src="assets/partners/${e(p.mark)}" alt="${e(t(...p.name))}" loading="lazy">
     </a>
   </li>`).join('');
-  return `<section class="wrap partners reveal" id="item-partners">
+  return `<section class="wrap partners" id="item-partners">
     ${sectionTitle('合作单位','Collaborating institutions')}
     <ul class="partner-marks">${marks}</ul>
   </section>`;
@@ -164,9 +167,8 @@ function historyTimeline() {
     const controlY = rise * (1 - from * to / lastX ** 2);
     return `M${from} ${heightAt(from)} Q${controlX} ${controlY} ${to} ${heightAt(to)}`;
   }
-  return `<section class="lab-history" aria-labelledby="history-heading">
-    <h3 id="history-heading" class="reveal">${t('实验室大事记','Lab milestones')}</h3>
-    <div class="history-window" role="region" aria-labelledby="history-heading" tabindex="0">
+  return `<div class="lab-history">
+    <section class="history-window" aria-label="${t('实验室历史时间线','Lab timeline')}" tabindex="0">
       <div class="history-artboard">
         <svg class="history-path" viewBox="0 -36 1000 132" preserveAspectRatio="none" aria-hidden="true">
           <path class="history-line" d="${arc(12, lastX)}"/>
@@ -174,10 +176,10 @@ function historyTimeline() {
         </svg>
         <ol style="--columns:${milestones.length}">${milestones.map(({year, title, detail, url},i) => `<li style="--step:${i}; --offset:${heightAt(markerX(i))}px">
           <span class="milestone-year">${e(year)}</span>
-          <h4>${referencedText(url,t(...title))}</h4>
+          <h3>${referencedText(url,t(...title))}</h3>
           <p>${e(t(...detail))}</p>
         </li>`).join('')}</ol>
       </div>
-    </div>
-  </section>`;
+    </section>
+  </div>`;
 }

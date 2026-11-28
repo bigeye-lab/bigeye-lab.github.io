@@ -51,9 +51,6 @@ const personName=p=>p.url?ext(p.url,name(p),'name-link'):e(name(p));
 const mail=value=>value?`<a href="mailto:${e(value)}">${e(value)}</a>`:'—';
 function stamp(date) { return String(date||'').replaceAll('-','.'); }
 function chronological(list){return [...list].sort((a,b)=>String(b.date||b.year||'').localeCompare(String(a.date||a.year||'')));}
-function heading(section,description=''){
-  return `<div class="page-head"><div class="wrap${section==='news'?' reveal':''}"><div class="kicker"><i></i>BIGEYE LAB &nbsp; / &nbsp; ${e(dict[section][1].toUpperCase())}</div><h1>${e(sectionName(section))}</h1>${description?'<p>'+e(description)+'</p>':''}</div></div>`;
-}
 function localLink(section,item,label){return `<a href="${href(section,item.id)}">${e(label||itemTitle(item,section))}</a>`;}
 function sectionTitle(zh,en){return `<div class="section-name"><h2>${e(t(zh,en))}</h2>${lang==='zh'?'<small>'+e(en)+'</small>':''}</div>`;}
 function directory(items,section){

@@ -8,7 +8,7 @@ function graduationYear(person) {
 }
 function peopleSection(){
  const links=Object.keys(groups).map(k=>[k,t(...groups[k])]);
- return heading('people')+`<div class="wrap chapter">${directory(links,'people')}<div class="chapter-body">${links.map(([key,label])=>{
+ return `<div class="wrap chapter">${directory(links,'people')}<div class="chapter-body">${links.map(([key,label])=>{
  const entries=people.filter(p=>p.group===key);
  const faculty=['lead','faculty'].includes(key);
  let inside;
@@ -192,18 +192,18 @@ function bindPapers(target) {
   };
 }
 function papersSection() {
-  return heading('papers')+`<div class="wrap chapter"><div id="year-nav"></div><div class="chapter-body">
+  return `<div class="wrap chapter"><div id="year-nav"></div><div class="chapter-body">
     <div class="paper-toolbar">${venueFilter()}<span id="paper-total" role="status"></span></div>
     <div id="paper-list"></div><div id="paper-pager"></div></div></div>`;
 }
-function projectsSection(){return heading('projects')+`<div class="wrap archive-content"><div class="split-head"><h2>${t('项目档案','Project archive')}</h2>${ext('https://bigeye.au.tsinghua.edu.cn/Projects.html',t('旧站项目目录','Original catalogue'),'more')}</div><div class="projects-grid">${projects.map(p=>`<article id="item-${e(p.id)}" class="project"><div class="project-glyph" aria-hidden="true"></div><h3>${e(itemTitle(p,'projects'))}</h3>${summary(p)?'<p>'+e(summary(p))+'</p>':''}${p.date?'<small>'+e(stamp(p.date))+'</small>':''}${(p.links||[]).map(l=>ext(l.url,l.title,'source-link')).join('')}${p.url&&!p.url.includes('/Projects.html')?ext(p.url,t('项目主页','Project website'),'source-link'):''}</article>`).join('')}</div></div>`;}
+function projectsSection(){return `<div class="wrap archive-content"><div class="split-head"><h2>${t('项目档案','Project archive')}</h2>${ext('https://bigeye.au.tsinghua.edu.cn/Projects.html',t('旧站项目目录','Original catalogue'),'more')}</div><div class="projects-grid">${projects.map(p=>`<article id="item-${e(p.id)}" class="project"><div class="project-glyph" aria-hidden="true"></div><h3>${e(itemTitle(p,'projects'))}</h3>${summary(p)?'<p>'+e(summary(p))+'</p>':''}${p.date?'<small>'+e(stamp(p.date))+'</small>':''}${(p.links||[]).map(l=>ext(l.url,l.title,'source-link')).join('')}${p.url&&!p.url.includes('/Projects.html')?ext(p.url,t('项目主页','Project website'),'source-link'):''}</article>`).join('')}</div></div>`;}
 function albumTile(a,photoIndex=0){
  const photo=a.photos?.[photoIndex], tag=photo?'a':'article';
  const interactive=photo?`href="${href('albums',a.id)}" data-album="${e(a.id)}" data-photo="${photoIndex}"`:'';
  const content=photo?`<img loading="lazy" src="${safeURL(photo.src)}" alt="${e(t(photo.caption,photo.en)||itemTitle(a,'albums'))}">`:`<div class="no-photo">${t('仅存文字记录','Archive record only')}</div>`;
  return `<${tag} class="album-tile" id="item-${e(a.id)}${photoIndex ? '-'+photoIndex : ''}" ${interactive}>${content}<div><small>${e(stamp(a.date)||t('实验室影像','Lab archive'))}</small><h3>${e(itemTitle(a,'albums'))}</h3></div></${tag}>`;
 }
-function albumsSection(){return heading('albums')+`<div class="wrap archive-content"><div class="split-head"><h2>${t('实验室记忆','From the archive')}</h2>${ext('https://bigeye.au.tsinghua.edu.cn/photos.html',t('旧站相册','Original gallery'),'more')}</div><div class="albums-grid">${albums.flatMap(a=>a.photos.length?a.photos.map((_,i)=>albumTile(a,i)):[albumTile(a)]).join('')}</div></div>`;}
+function albumsSection(){return `<div class="wrap archive-content"><div class="split-head"><h2>${t('实验室记忆','From the archive')}</h2>${ext('https://bigeye.au.tsinghua.edu.cn/photos.html',t('旧站相册','Original gallery'),'more')}</div><div class="albums-grid">${albums.flatMap(a=>a.photos.length?a.photos.map((_,i)=>albumTile(a,i)):[albumTile(a)]).join('')}</div></div>`;}
 function showAlbum(album,index=0) {
   const photo=album?.photos?.[index];
   if(!photo)return;
@@ -238,7 +238,7 @@ function newsSection(id) {
   const ordered=chronological(news);
   const index=ordered.findIndex(n=>n.id===id);
   if(index<0) {
-    return heading('news')+`<div class="wrap archive-content news-list">
+    return `<div class="wrap archive-content news-list">
       ${ordered.map(n=>`<article class="news-row reveal">
         <a class="news-hit" href="${href('news',n.id)}">
           <span class="project-glyph" aria-hidden="true"></span>

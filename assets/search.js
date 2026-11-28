@@ -85,7 +85,7 @@ function searchSection() {
   resultsView={page,size,query};
   const first=(page-1)*size,last=Math.min(first+size,list.length);
   const count=list.length?t('共 '+list.length+' 条结果，显示第 '+(first+1)+'–'+last+' 条',list.length+' results · Showing '+(first+1)+'–'+last):t('没有找到匹配的结果。','No matching results.');
-  return heading('search')+`<div class="wrap search-page">${searchForm('page-search',query)}
+  return `<div class="wrap search-page"><h1 class="sr">${e(sectionName('search'))}</h1>${searchForm('page-search',query)}
     <p class="result-count" role="status">${e(count)}</p><div id="full-results">${list.slice(first,last).map(entry=>searchResult(entry,true)).join('')}</div>
     ${pager(list.length,resultsView,(n,k)=>searchURL(query,n,k))}</div>`;
 }
