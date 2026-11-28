@@ -36,7 +36,7 @@ window.MILESTONES = [
     url: "https://www.rd.tsinghua.edu.cn/info/1054/1497.htm"
   },
   {
-    year: "2026", title: ["大眼睛实验室（深圳）成立", "BIGEYE Laboratory (Shenzhen) established"],
+    year: "2026", title: ["大眼睛（深圳）实验室成立", "BIGEYE (Shenzhen) Laboratory established"],
     detail: ["崔森受聘为深研院助理研究员，\n指导世界模型与具身智能研究。", "Sen Cui joined Tsinghua SIGS\nto guide work on embodied AI."],
     url: "#/news/website-renewal"
   }
