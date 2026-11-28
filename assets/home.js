@@ -1,18 +1,16 @@
 'use strict';
-let heroRibbons, slideIndex=0, slideTimer, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let stopSlides, slideIndex=0, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const acceptedPaper = paper => ['conference','journal'].includes(paper.type) && !/^(arxiv|biorxiv|medrxiv)$/i.test(paper.venue || '');
 const acceptedPapers = chronological(papers.filter(acceptedPaper));
 const features = acceptedPapers.slice(0, SITE.featuredCount || 5);
 const featureTitle = paper => t(paper.zh || paper.title, paper.shortEn || paper.title);
 
-function slidePanel() {
-  const paper = features[slideIndex];
-  if (!paper) return `<h1>${t('大眼睛实验室','BIGEYE Laboratory')}</h1>`;
+function slidePanel(paper, index) {
   const authors = Array.isArray(paper.authors) ? paper.authors.join(', ') : paper.authors;
   const artwork = safeURL(paper.figure);
-  return `<div class="research-slide" data-slide="${slideIndex}">
-    ${artwork ? '<img class="figure-ambient" aria-hidden="true" alt="" src="'+artwork+'">' : ''}
-    ${artwork ? `<figure class="research-figure"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" fetchpriority="high"></figure>` : ''}
+  const active = index === slideIndex;
+  return `<div class="research-slide" data-slide="${index}"${active ? '' : ' inert'}>
+    ${artwork ? `<figure class="research-figure"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" draggable="false"${active ? ' fetchpriority="high"' : ''}></figure>` : ''}
     <div class="research-copy">
       <div class="research-meta">${e(paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
       <div class="research-authors">${e(authors)}</div>
@@ -27,42 +25,74 @@ function slideControl(direction, edge = false) {
   return `<button class="${edge ? 'edge-control' : 'dot-control'} ${direction}" data-step="${direction === 'prev' ? -1 : 1}" aria-label="${label}">${edge ? icon(direction) : '<span aria-hidden="true">'+(direction==='prev'?'◀':'▶')+'</span>'}</button>`;
 }
 function slider() {
+  const panels = features.map(slidePanel);
   const dots = features.map((paper,i) => `<button class="slide-dot" data-index="${i}" aria-label="${e((i+1)+' / '+features.length+' · '+featureTitle(paper))}" aria-pressed="${i === slideIndex}"><span></span></button>`).join('');
   return `<section class="hero" aria-label="${t('最新录用论文','Recent accepted publications')}">
     <canvas class="hero-ribbons" aria-hidden="true"></canvas>
-    <div id="slidepanel">${slidePanel()}</div>
+    <div id="slidepanel">${panels.join('') || `<h1>${t('大眼睛实验室','BIGEYE Laboratory')}</h1>`}</div>
     ${features.length > 1 ? slideControl('prev',true)+slideControl('next',true)+
       `<div class="dots-wrap"><div class="dot-bar">${slideControl('prev')}${dots}${slideControl('next')}</div><button class="pause-slide" id="pause"></button></div>` : ''}
   </section>`;
 }
-function setSlide(index) {
-  slideIndex = (index + features.length) % features.length;
-  $('#slidepanel').innerHTML = slidePanel();
-  $$('.slide-dot').forEach((button,i) => button.setAttribute('aria-pressed',String(i === slideIndex)));
-}
-function scheduleSlide() {
-  clearInterval(slideTimer);
-  if (userPaused) return;
-  slideTimer = setInterval(() => {
-    if (!document.hidden && window.scrollY < window.innerHeight && !document.activeElement?.closest('.research-copy')) setSlide(slideIndex+1);
-  },7000);
-}
 function startSlides() {
-  heroRibbons = mountHeroRibbons($('.hero'), userPaused);
+  const hero = $('.hero'), track = $('#slidepanel');
+  const ribbons = mountHeroRibbons(hero);
+  let timer;
+  stopSlides = () => {
+    clearInterval(timer);
+    ribbons?.dispose();
+  };
   if (features.length < 2) return;
-  const pause = $('#pause');
+  const pause = $('#pause'), dots = $$('.slide-dot',hero);
+  function show(index) {
+    const next = (index + features.length) % features.length;
+    if (next === slideIndex) return;
+    track.children[slideIndex].inert = true;
+    dots[slideIndex].setAttribute('aria-pressed','false');
+    slideIndex = next;
+    track.children[next].inert = false;
+    dots[next].setAttribute('aria-pressed','true');
+  }
+  function schedule() {
+    clearInterval(timer);
+    if (!userPaused) timer = setInterval(() => {
+      if (!document.hidden && hero.getBoundingClientRect().bottom>0 && !document.activeElement?.closest('.research-copy')) show(slideIndex+1);
+    },7000);
+  }
   function updatePause() {
-    heroRibbons?.setPaused(userPaused);
     pause.innerHTML = icon(userPaused ? 'play' : 'pause');
     pause.setAttribute('aria-label',userPaused ? t('播放轮播','Play slideshow') : t('暂停轮播','Pause slideshow'));
-    scheduleSlide();
+    schedule();
   }
-  $('.hero').onclick = event => {
+  let touchStart, swiped = false;
+  track.addEventListener('pointerdown',event => {
+    swiped = false;
+    if (event.pointerType === 'touch' && event.isPrimary) {
+      touchStart = {x:event.clientX,y:event.clientY};
+    } else {
+      touchStart = null;
+    }
+  });
+  track.addEventListener('pointercancel',() => { touchStart = null; });
+  track.addEventListener('pointerup',event => {
+    if (!touchStart) return;
+    const dx = event.clientX-touchStart.x, dy = event.clientY-touchStart.y;
+    touchStart = null;
+    if (Math.abs(dx)>50 && Math.abs(dx)>1.4*Math.abs(dy)) {
+      swiped = true;
+      show(slideIndex + (dx<0 ? 1 : -1));
+      schedule();
+    }
+  });
+  track.addEventListener('click',event => {
+    if (swiped && event.detail>0) event.preventDefault();
+  });
+  hero.onclick = event => {
     const button = event.target.closest('button');
     if (!button) return;
     if (button === pause) {userPaused = !userPaused;updatePause();return;}
-    setSlide(button.hasAttribute('data-index') ? Number(button.dataset.index) : slideIndex+Number(button.dataset.step));
-    scheduleSlide();
+    show(button.hasAttribute('data-index') ? Number(button.dataset.index) : slideIndex+Number(button.dataset.step));
+    schedule();
   };
   updatePause();
 }

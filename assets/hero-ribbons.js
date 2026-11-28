@@ -1,6 +1,6 @@
 'use strict';
 
-function mountHeroRibbons(hero, paused) {
+function mountHeroRibbons(hero) {
   const canvas = hero.querySelector('.hero-ribbons');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
@@ -164,11 +164,11 @@ function mountHeroRibbons(hero, paused) {
     if (elapsed < 38) { requestDraw(); return; }
     lastTime = time;
     const dt = Math.min(elapsed, 90) / 1000;
-    if (motion.matches && !paused) clock += dt;
+    if (motion.matches) clock += dt;
     if (wakeTime) advanceWind(dt);
     if (fadeChanging) advanceFade(dt);
     paint();
-    if (motion.matches && (!paused || wakeTime || fadeChanging)) requestDraw();
+    if (motion.matches) requestDraw();
   }
 
   function resetInteraction() {
@@ -210,7 +210,6 @@ function mountHeroRibbons(hero, paused) {
   motion.addEventListener('change', () => { resetInteraction(); requestDraw(); }, options);
   document.addEventListener('visibilitychange', () => { resetInteraction(); requestDraw(); }, options);
   return {
-    setPaused(value) { paused = value; requestDraw(); },
     dispose() {
       listeners.abort();
       resize.disconnect();

@@ -127,9 +127,9 @@ function observeReveals(root=document) {
   }
 }
 function render(navigate=true){
- heroRibbons?.dispose();
- heroRibbons=null;
- clearInterval(slideTimer);clearInterval(galleryTimer);galleryResize?.disconnect();revealObserver?.disconnect();if($('#viewer').open)$('#viewer').close();
+ stopSlides?.();
+ stopSlides=null;
+ clearInterval(galleryTimer);galleryResize?.disconnect();revealObserver?.disconnect();if($('#viewer').open)$('#viewer').close();
  let [,section,id]=location.hash.split('?')[0].split('/');if(!Object.hasOwn(dict,section))section='home';
  try{id=id?decodeURIComponent(id):'';}catch{id='';}
  if(section==='papers'&&!id&&navigate)paperView.page=1;
