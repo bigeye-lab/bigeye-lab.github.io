@@ -18,7 +18,7 @@ const groups = {
   phd:['博士研究生','Doctoral students'], masters:['硕士研究生','Master’s students'],
   postdocAlumni:['出站博士后','Former postdoctoral researchers'],
   phdAlumni:['毕业博士生','Doctoral alumni'], mastersAlumni:['毕业硕士生','Master’s alumni'],
-  intern:['访问学生','Visiting students']
+  intern:['本科生与访问学生','Undergraduates and visiting students']
 };
 const types={conference:['会议','Conferences'], journal:['期刊','Journals'],preprint:['预印本','Preprints'],other:['其他','Other']};
 const icons={
