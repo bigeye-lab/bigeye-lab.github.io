@@ -12,7 +12,7 @@ function slidePanel() {
   const artwork = safeURL(paper.figure);
   return `<div class="research-slide" data-slide="${slideIndex}">
     ${artwork ? '<img class="figure-ambient" aria-hidden="true" alt="" src="'+artwork+'">' : ''}
-    ${artwork ? `<a class="research-figure" href="${artwork}" target="_blank" rel="noopener" aria-label="${e(t('查看论文原图','Open paper figure'))}"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" fetchpriority="high"></a>` : ''}
+    ${artwork ? `<figure class="research-figure"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" fetchpriority="high"></figure>` : ''}
     <div class="research-copy">
       <div class="research-meta">${e(paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
       <div class="research-authors">${e(authors)}</div>
@@ -44,7 +44,7 @@ function scheduleSlide() {
   clearInterval(slideTimer);
   if (userPaused) return;
   slideTimer = setInterval(() => {
-    if (!document.hidden && window.scrollY < window.innerHeight && !document.activeElement?.closest('.research-copy,.research-figure')) setSlide(slideIndex+1);
+    if (!document.hidden && window.scrollY < window.innerHeight && !document.activeElement?.closest('.research-copy')) setSlide(slideIndex+1);
   },7000);
 }
 function startSlides() {
