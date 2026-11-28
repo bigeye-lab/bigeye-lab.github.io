@@ -43,8 +43,8 @@ async function countVisitor(){
 }
 function bindChrome(section,id){
  $('#language').onclick=()=>{
-   const query=$('#site-search')?.value,scroll=window.scrollY;lang=t('en','zh');storage.set('bigeye-language',lang);
-   render(false);if(query&&$('#site-search')){$('#site-search').value=query;drawSearch();}window.scrollTo(0,scroll);$('#language').focus({preventScroll:true});
+   const scroll=window.scrollY;lang=t('en','zh');storage.set('bigeye-language',lang);
+   render(false);window.scrollTo(0,scroll);$('#language').focus({preventScroll:true});
  };
  $('#menu').onclick=()=>{let open=$('#nav').classList.toggle('open');$('#menu').setAttribute('aria-expanded',String(open));$('#menu').setAttribute('aria-label',open?t('收起导航','Close menu'):t('展开导航','Open menu'));$('#menu').innerHTML=icon(open?'close':'menu');};
  if(section==='home'){startSlides();startGallery();}
@@ -113,7 +113,7 @@ function updateReveals(entries) {
 }
 const scrollComponents=[
   '.reveal', '.history-window', '.partners .section-name', '.partner-marks li',
-  '.search-box', '.home-gallery .split-head', '.gallery-carousel',
+  '.home-gallery .split-head', '.gallery-carousel',
   '.group > h2', '.person-profile', '.group .table-scroll tr', '.group .empty',
   '.paper', '.paper-toolbar', '.archive-content > .split-head', '.albums-grid .album-tile', '.project',
   '.search-page .full-search', '.result-count', '#full-results .result', '.pagination',

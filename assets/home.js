@@ -117,7 +117,7 @@ function startGallery() {
 }
 
 function partnerSection() {
-  const marks=window.PARTNERS.map(p=>`<li>
+  const marks=window.PARTNERS.map((p,index)=>`<li style="--step:${index}">
     <a href="${safeURL(p.url)}" target="_blank" rel="noopener noreferrer">
       <img src="assets/partners/${e(p.mark)}" alt="${e(t(...p.name))}" loading="lazy">
     </a>
@@ -136,7 +136,7 @@ function home(){
  const paperRows=acceptedPapers.slice(0,3).map(p=>entry(p,'papers',p.venue+' · '+p.year));
  const projectRows=chronological(projects).slice(0,4).map(p=>entry(p,'projects',p.date||p.reference||t('项目档案','Project archive')));
  const newsRows=chronological(news).slice(0,10).map(n=>entry(n,'news',stamp(n.date)));
- return slider()+searchBox()+`<div class="wrap home-overview">
+ return slider()+`<div class="wrap home-overview">
  <div id="item-overview" class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室，由自动化系张长水教授领衔。','Professor Changshui Zhang of the Department of Automation leads BIGEYE at Tsinghua University.')}</p></div>
  ${historyTimeline()}
  <div class="overview-grid" id="item-overview-cards">

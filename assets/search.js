@@ -44,13 +44,11 @@ function searchURL(query,page=1,size=25) {
   const encoded=params.toString();
   return '#/search'+(encoded?'?'+encoded:'');
 }
-function searchResult({section,item},detailed=false) {
+function searchResult({section,item}) {
   let detail='';
-  if(detailed){
-    if(section==='papers')detail=[item.venue,item.year,item.authors].filter(Boolean).join(' · ');
-    else if(section==='people' && item.id)detail=[t(...groups[item.group]),t(item.title,item.titleEn),t(item.destination,item.destinationEn)].filter(Boolean).join(' · ');
-    else detail=summary(item)||stamp(item.date);
-  }
+  if(section==='papers')detail=[item.venue,item.year,item.authors].filter(Boolean).join(' · ');
+  else if(section==='people' && item.id)detail=[t(...groups[item.group]),t(item.title,item.titleEn),t(item.destination,item.destinationEn)].filter(Boolean).join(' · ');
+  else detail=summary(item)||stamp(item.date);
   return `<a class="result" href="${href(section,item.id)}"><small>${sectionName(section)}</small><div><b>${e(itemTitle(item,section))}</b>${detail?'<p>'+e(detail)+'</p>':''}</div></a>`;
 }
 function searchForm(id,value='',compact=false) {
@@ -61,16 +59,6 @@ function searchForm(id,value='',compact=false) {
     ${compact?'':`<button type="button" data-clear aria-label="${t('清除搜索词','Clear search')}" title="${t('清除搜索词','Clear search')}">${icon('close')}</button>`}
     <button type="submit" aria-label="${label}">${icon('search')}</button>
   </form>`;
-}
-function drawSearch() {
-  const query=$('#site-search').value.trim(),out=$('#results');
-  out.hidden=!query;
-  if(!query){out.innerHTML='';return;}
-  const list=searchContent(query);
-  out.innerHTML=`<p role="status">${t('找到 '+list.length+' 条结果',list.length+' results')}</p>${list.slice(0,8).map(entry=>searchResult(entry)).join('')}${list.length>8?`<a class="all-results" href="${e(searchURL(query))}">${t('显示更多结果','View all results')}</a>`:''}`;
-}
-function searchBox() {
-  return `<section class="search-box wrap"><h2>${t('快速搜索','Search the lab')}</h2>${searchForm('site-search')}<div id="results" hidden></div></section>`;
 }
 function searchParams() {
   return new URLSearchParams(location.hash.split('?')[1]||'');
@@ -86,7 +74,7 @@ function searchSection() {
   const first=(page-1)*size,last=Math.min(first+size,list.length);
   const count=list.length?t('共 '+list.length+' 条结果，显示第 '+(first+1)+'–'+last+' 条',list.length+' results · Showing '+(first+1)+'–'+last):t('没有找到匹配的结果。','No matching results.');
   return `<div class="wrap search-page"><h1 class="sr">${e(sectionName('search'))}</h1>${searchForm('page-search',query)}
-    <p class="result-count" role="status">${e(count)}</p><div id="full-results">${list.slice(first,last).map(entry=>searchResult(entry,true)).join('')}</div>
+    <p class="result-count" role="status">${e(count)}</p><div id="full-results">${list.slice(first,last).map(searchResult).join('')}</div>
     ${pager(list.length,resultsView,(n,k)=>searchURL(query,n,k))}</div>`;
 }
 function bindSearchForms() {
@@ -101,6 +89,5 @@ function bindSearchForms() {
     const clear=$('[data-clear]',form);
     if(clear)clear.onclick=()=>{input.value='';input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));};
   }
-  if($('#site-search'))$('#site-search').oninput=drawSearch;
   if($('#full-results'))bindPager(resultsView,(n,k)=>searchURL(resultsView.query,n,k),'#full-results');
 }
