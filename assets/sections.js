@@ -18,7 +18,8 @@ function peopleSection(){
   const degreeAlumni=key==='phdAlumni'||key==='mastersAlumni';
   const timeHeading=degreeAlumni?t('毕业时间','Graduation year'):alumni?t('在站时间','Postdoctoral period'):t('入学年份','Year admitted');
   const yearNote=t('优先采用毕业记录或就读结束年份；仅有学位论文记录时采用答辩年份。','Based on graduation or study end dates. The defense year is used when only a thesis record is available.');
-  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('邮箱','Email'),t('主页','Website')]:[t('姓名','Name'),timeHeading,t('邮箱','Email'),...(alumni?[t('经历','Experience')]:[])];
+  const showInterests=entries.some(p=>p.interests);
+  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('主页','Website')]:[t('姓名','Name'),timeHeading,...(showInterests?[t('研究兴趣','Research interests')]:[]),...(alumni?[t('经历','Experience')]:[])];
   function row(p){
    const period=degreeAlumni?graduationYear(p):p.period||'—';
    const defenseRecord=p.degreeHistory?.find(d=>d.defenseDate===p.defenseDate);
@@ -26,7 +27,8 @@ function peopleSection(){
    const person=personName(p);
    const school=[t(p.school,p.schoolEn||p.school),t(p.college,p.collegeEn||p.college)].filter(Boolean).join(' / ');
    const highlight=referencedText(p.destinationSource,t(p.destination,p.destinationEn||p.destination)||'—','degree-record');
-   const data=intern?[person,e(period),e(t(p.grade,p.gradeEn||p.grade)||'—'),e(school||'—'),mail(p.email),ext(p.url,t('主页','Website'))||'—']:[person,when,mail(p.email),...(alumni?[highlight]:[])];
+   const interests=e(t(p.interests,p.interestsEn||p.interests)||'—');
+   const data=intern?[person,e(period),e(t(p.grade,p.gradeEn||p.grade)||'—'),e(school||'—'),ext(p.url,t('主页','Website'))||'—']:[person,when,...(showInterests?[interests]:[]),...(alumni?[highlight]:[])];
    return `<tr id="item-${e(p.id)}">${data.map(d=>'<td>'+d+'</td>').join('')}</tr>`;
   }
   inside=`<div class="table-scroll"><table${alumni?' class="alumni-table"':''}><thead><tr>${heads.map(h=>'<th scope="col"'+(degreeAlumni&&h===timeHeading?' title="'+e(yearNote)+'"':'')+'>'+h+'</th>').join('')}</tr></thead><tbody>${entries.map(row).join('')}</tbody></table></div>${entries.length?'':'<p class="empty">'+t('成员资料整理中。','Member details are being compiled.')+'</p>'}`;
