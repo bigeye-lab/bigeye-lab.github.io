@@ -18,7 +18,7 @@ function peopleSection(){
   const degreeAlumni=key==='phdAlumni'||key==='mastersAlumni';
   const timeHeading=degreeAlumni?t('毕业时间','Graduation year'):alumni?t('在站时间','Postdoctoral period'):t('入学年份','Year admitted');
   const yearNote=t('优先采用毕业记录或就读结束年份；仅有学位论文记录时采用答辩年份。','Based on graduation or study end dates. The defense year is used when only a thesis record is available.');
-  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('邮箱','Email'),t('主页','Website')]:[t('姓名','Name'),timeHeading,t('邮箱','Email'),...(alumni?[t('代表性经历','Selected career highlights')]:[])];
+  let heads=intern?[t('姓名','Name'),t('访问起始','Start date'),t('访问时年级','Year of study'),t('院校 / 学院','Institution / School'),t('邮箱','Email'),t('主页','Website')]:[t('姓名','Name'),timeHeading,t('邮箱','Email'),...(alumni?[t('经历','Experience')]:[])];
   function row(p){
    const period=degreeAlumni?graduationYear(p):p.period||'—';
    const defenseRecord=p.degreeHistory?.find(d=>d.defenseDate===p.defenseDate);
