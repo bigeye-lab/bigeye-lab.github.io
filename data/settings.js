@@ -11,7 +11,7 @@ window.PARTNERS = [
   {mark: "riken.svg", name: ["日本理化学研究所", "RIKEN"], url: "https://www.riken.jp/"},
   {mark: "slai.png", name: ["深圳河套学院", "Shenzhen Loop Area Institute"], url: "https://www.slai.edu.cn/"},
   {mark: "bza.png", name: ["北京中关村学院", "Zhongguancun Academy"], url: "https://www.bza.edu.cn/"},
-  {mark: "pcl.png", name: ["鹏城实验室", "Pengcheng Laboratory"], url: "https://www.pcl.ac.cn/"}
+  {mark: "pcl.png?v=2", name: ["鹏城实验室", "Pengcheng Laboratory"], url: "https://www.pcl.ac.cn/"}
 ];
 
 window.MILESTONES = [
