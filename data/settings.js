@@ -21,22 +21,22 @@ window.MILESTONES = [
     url: "https://bigeye.au.tsinghua.edu.cn/Introduction.html"
   },
   {
-    year: "1996", title: ["最早可查的硕士论文答辩", "Earliest recorded master’s defense"],
+    year: "1996", title: ["第一篇硕士论文", "First master’s thesis"],
     detail: ["宋扬、贾玮在张长水指导下，\n研究人脸图像压缩与人脸检测。", "Yang Song and Wei Jia studied\nface compression and detection."],
     url: "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=191006"
   },
   {
-    year: "2011", title: ["全国优秀博士学位论文", "National dissertation award"],
+    year: "2011", title: ["第一篇全国优秀博士论文", "First national excellent doctoral dissertation"],
     detail: ["张长水指导的博士生王飞，\n以图上半监督学习研究获奖。", "Fei Wang won for his work on\nsemi-supervised graph learning."],
     url: "https://www.tsinghua.org.cn/info/1012/3078.htm"
   },
   {
-    year: "2018", title: ["当选 IEEE Fellow", "IEEE Fellow, Class of 2018"],
+    year: "2018", title: ["张长水当选 IEEE Fellow", "Changshui Zhang elected IEEE Fellow"],
     detail: ["张长水因在信号处理中应用\n半监督学习而当选 IEEE 会士。", "Zhang applied semi-supervised\nlearning to signal processing."],
     url: "https://www.rd.tsinghua.edu.cn/info/1054/1497.htm"
   },
   {
-    year: "2026", title: ["在深圳延续研究", "Research in Shenzhen"],
+    year: "2026", title: ["大眼睛实验室（深圳）成立", "BIGEYE Laboratory (Shenzhen) established"],
     detail: ["崔森受聘为深研院助理研究员，\n指导世界模型与具身智能研究。", "Sen Cui joined Tsinghua SIGS\nto guide work on embodied AI."],
     url: "#/news/website-renewal"
   }
