@@ -9,7 +9,9 @@ window.PARTNERS = [
   {mark: "iiis.png", name: ["清华大学交叉信息研究院", "Institute for Interdisciplinary Information Sciences, Tsinghua University"], url: "https://iiis.tsinghua.edu.cn/"},
   {mark: "collegeai.png", name: ["清华大学人工智能学院", "College of AI, Tsinghua University"], url: "https://collegeai.tsinghua.edu.cn/"},
   {mark: "riken.svg", name: ["日本理化学研究所", "RIKEN"], url: "https://www.riken.jp/"},
-  {mark: "slai.png", name: ["深圳河套学院", "Shenzhen Loop Area Institute"], url: "https://www.slai.edu.cn/"}
+  {mark: "slai.png", name: ["深圳河套学院", "Shenzhen Loop Area Institute"], url: "https://www.slai.edu.cn/"},
+  {mark: "bza.png", name: ["北京中关村学院", "Zhongguancun Academy"], url: "https://www.bza.edu.cn/"},
+  {mark: "pcl.png", name: ["鹏城实验室", "Pengcheng Laboratory"], url: "https://www.pcl.ac.cn/"}
 ];
 
 window.MILESTONES = [
