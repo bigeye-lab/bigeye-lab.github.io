@@ -144,6 +144,8 @@ window.PEOPLE = [
     "group": "phd",
     "name": "郑从杰",
     "en": "Congjie Zheng",
+    "interests": "Harness · AI for Science",
+    "interestsEn": "Harness · AI for Science",
     "membershipSource": "实验室提供的在读成员名单",
     "source": "https://arxiv.org/pdf/2606.17546",
     "school": "清华大学",
@@ -176,6 +178,8 @@ window.PEOPLE = [
     "group": "phd",
     "name": "肖明瑞",
     "en": "Mingrui Xiao",
+    "interests": "具身智能 · 世界模型",
+    "interestsEn": "Embodied AI · World models",
     "period": "2026",
     "periodSource": "实验室提供的入学年份",
     "membershipSource": "实验室提供的在读成员名单"
