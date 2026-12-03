@@ -9,7 +9,7 @@ function slidePanel(paper, index) {
   const authors = Array.isArray(paper.authors) ? paper.authors.join(', ') : paper.authors;
   const artwork = safeURL(paper.figure);
   const active = index === slideIndex;
-  return `<div class="research-slide" data-slide="${index}"${active ? '' : ' inert'}>
+  return `<div class="research-slide${artwork ? '' : ' no-art'}" data-slide="${index}"${active ? '' : ' inert'}>
     ${artwork ? `<figure class="research-figure"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" draggable="false"${active ? ' fetchpriority="high"' : ''}></figure>` : ''}
     <div class="research-copy">
       <div class="research-meta">${e(paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
