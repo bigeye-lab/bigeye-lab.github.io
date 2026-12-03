@@ -43,6 +43,12 @@ html {
   gap: clamp(16px,2.5vw,54px);
   padding: 55px max(5.1vw,calc((100% - 1560px)/2)) 86px;
 }
+.research-slide.no-art {
+  grid-template-columns: minmax(0, 1fr);
+}
+.research-slide.no-art .research-copy {
+  max-width: 68ch;
+}
 .research-slide[inert] {
   z-index: 0;
   opacity: 0;
