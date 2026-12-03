@@ -41,7 +41,7 @@ for (const p of papers) {
   if (!venueMap.has(kind)) venueMap.set(kind,new Set());
   venueMap.get(kind).add(p.venue);
 }
-const checkedVenues = new Map([...venueMap].map(([kind,venues]) => [kind,new Set(['conference','journal'].includes(kind) ? venues : [])]));
+const checkedVenues = new Map([...venueMap].map(([kind,venues]) => [kind,new Set(venues)]));
 const paperView = {page:1,size:50,kind:null};
 const pageSizes = [25,50,100];
 
