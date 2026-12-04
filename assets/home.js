@@ -1,5 +1,6 @@
 'use strict';
-let stopSlides, slideIndex=0, userPaused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Auto-advance regardless of the system motion preference; the pause control remains available.
+let stopSlides, slideIndex=0, userPaused=false;
 const acceptedPaper = paper => ['conference','journal'].includes(paper.type) && !/^(arxiv|biorxiv|medrxiv)$/i.test(paper.venue || '');
 const acceptedPapers = chronological(papers.filter(acceptedPaper));
 const features = acceptedPapers.slice(0, SITE.featuredCount || 5);
@@ -57,7 +58,7 @@ function startSlides() {
     clearInterval(timer);
     if (!userPaused) timer = setInterval(() => {
       if (!document.hidden && hero.getBoundingClientRect().bottom>0 && !document.activeElement?.closest('.research-copy')) show(slideIndex+1);
-    },7000);
+    },4500);
   }
   function updatePause() {
     pause.innerHTML = icon(userPaused ? 'play' : 'pause');
