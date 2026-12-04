@@ -58,7 +58,7 @@ function startSlides() {
     clearInterval(timer);
     if (!userPaused) timer = setInterval(() => {
       if (!document.hidden && hero.getBoundingClientRect().bottom>0 && !document.activeElement?.closest('.research-copy')) show(slideIndex+1);
-    },1000);
+    },5000);
   }
   function updatePause() {
     pause.innerHTML = icon(userPaused ? 'play' : 'pause');
