@@ -1168,7 +1168,10 @@ window.ALUMNI = [
     "graduationSource": "实验室提供的毕业年份",
     "source": "https://doi.org/10.1109/ICRA57385.2026.11695822",
     "email": "liza19@mails.tsinghua.edu.cn",
-    "emailSource": "https://arxiv.org/html/2112.11018"
+    "emailSource": "https://arxiv.org/html/2112.11018",
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "zhilong-liang",
