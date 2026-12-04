@@ -333,5 +333,17 @@ window.PEOPLE = [
     "membershipSource": "https://sencui-thu.github.io/zh.html#people",
     "highlight": "一作：I-HWM（AAAI 2027）",
     "highlightEn": "First author: I-HWM (AAAI 2027)"
+  },
+  {
+    "id": "yifan-chen",
+    "group": "intern",
+    "name": "Yifan Chen",
+    "en": "Yifan Chen",
+    "period": "2026.04",
+    "periodSource": "课题组提供",
+    "membershipSource": "课题组提供",
+    "highlight": "一作：RoboCoach（2026.09）",
+    "highlightEn": "First author: RoboCoach (2026.09)",
+    "highlightSource": "https://arxiv.org/abs/2609.39685"
   }
 ];
