@@ -1381,7 +1381,10 @@ window.ALUMNI = [
         "thesis": "基于深度强化学习的符号化音乐生成",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=272484"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "ziang-yan",
