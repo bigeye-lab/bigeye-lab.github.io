@@ -656,7 +656,7 @@ body:is([data-section="news"],[data-section="search"]) #foot {margin-top: auto}
 }
 
 /* 时间线：手机与平板改为竖向，避免在 1240px 画布里横向拖动 */
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .history-window {overflow: visible}
   .history-artboard {min-width: 0; padding-bottom: 4px}
   .history-artboard::before {opacity: .18}
@@ -676,8 +676,9 @@ body:is([data-section="news"],[data-section="search"]) #foot {margin-top: auto}
 }
 
 /* 平板横屏与小笔记本：让时间线自适应宽度，不再横向拖动 */
-@media (min-width: 901px) and (max-width: 1300px) {
+@media (min-width: 1201px) and (max-width: 1300px) {
   .history-artboard {min-width: 0}
+  .lab-history p {font-size: .875rem}
 }
 
 /* 超窄屏（≤340px）：只保留校标与徽章，避免顶栏拥挤 */

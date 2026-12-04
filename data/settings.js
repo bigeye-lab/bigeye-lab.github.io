@@ -37,7 +37,7 @@ window.MILESTONES = [
   },
   {
     year: "2026", title: ["大眼睛（深圳）实验室成立", "BIGEYE (Shenzhen) Laboratory established"],
-    detail: ["崔森任清华大学助理教授、智源学者，\n负责大眼睛深圳实验室。", "Sen Cui heads BIGEYE Shenzhen as\nan assistant professor and BAAI Scholar."],
+    detail: ["崔森任清华大学助理教授、\n智源学者，负责深圳实验室。", "Sen Cui, assistant professor and\nBAAI Scholar; leads Shenzhen lab."],
     url: "#/news/website-renewal"
   }
 ];
