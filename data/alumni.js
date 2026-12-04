@@ -1411,7 +1411,10 @@ window.ALUMNI = [
       }
     ],
     "url": "https://www.yanziang.com/",
-    "email": "yza18@mails.tsinghua.edu.cn"
+    "email": "yza18@mails.tsinghua.edu.cn",
+    "destination": "宽德投资，研究员",
+    "destinationEn": "Researcher, WizardQuant",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "jiang-lu",
