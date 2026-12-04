@@ -307,8 +307,8 @@ window.PEOPLE = [
     "period": "2026.05",
     "periodSource": "崔森个人主页成员名单",
     "membershipSource": "https://sencui-thu.github.io/zh.html#people",
-    "highlight": "一作：哈密顿世界模型 RL（2026.09）",
-    "highlightEn": "First author: Hamiltonian world model RL (2026.09)",
+    "highlight": "一作：Hamiltonian world model for RL（2026.09）",
+    "highlightEn": "First author: Hamiltonian world model for RL (2026.09)",
     "highlightSource": "https://arxiv.org/abs/2610.35468"
   },
   {
