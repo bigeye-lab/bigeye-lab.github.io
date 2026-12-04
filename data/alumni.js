@@ -1221,8 +1221,8 @@ window.ALUMNI = [
     "period": "2019 – 2024",
     "graduation": "2024",
     "email": "cuis@mail.tsinghua.edu.cn",
-    "destination": "清华大学深圳国际研究生院助理研究员",
-    "destinationEn": "Assistant Researcher at Tsinghua Shenzhen International Graduate School",
+    "destination": "清华大学助理教授，大眼睛深圳负责人",
+    "destinationEn": "Assistant Professor at Tsinghua University; heads BIGEYE Shenzhen",
     "destinationSource": "#/people/sen-cui"
   },
   {

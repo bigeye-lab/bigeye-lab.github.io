@@ -37,7 +37,7 @@ window.MILESTONES = [
   },
   {
     year: "2026", title: ["大眼睛（深圳）实验室成立", "BIGEYE (Shenzhen) Laboratory established"],
-    detail: ["崔森受聘为深研院助理研究员，\n指导世界模型与具身智能研究。", "Sen Cui joined Tsinghua SIGS\nto guide work on embodied AI."],
+    detail: ["崔森任清华大学助理教授，\n负责大眼睛深圳实验室。", "Sen Cui heads BIGEYE Shenzhen\nas an assistant professor at Tsinghua."],
     url: "#/news/website-renewal"
   }
 ];
