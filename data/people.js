@@ -217,5 +217,121 @@ window.PEOPLE = [
     "schoolEn": "Tsinghua University",
     "college": "自动化系",
     "collegeEn": "Department of Automation"
+  },
+  {
+    "id": "bo-wang",
+    "group": "intern",
+    "name": "Bo Wang",
+    "en": "Bo Wang",
+    "period": "2026.02",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：AmbiguousWorld（2026.05）",
+    "highlightEn": "First author: AmbiguousWorld (2026.05)"
+  },
+  {
+    "id": "baohua-yin",
+    "group": "intern",
+    "name": "Baohua Yin",
+    "en": "Baohua Yin",
+    "period": "2025.12",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：HAI（2026.05）",
+    "highlightEn": "First author: HAI (2026.05)"
+  },
+  {
+    "id": "junyu-wu",
+    "group": "intern",
+    "name": "Junyu Wu",
+    "en": "Junyu Wu",
+    "period": "2025.12",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：VERDI（2026.08）",
+    "highlightEn": "First author: VERDI (2026.08)",
+    "highlightSource": "https://arxiv.org/abs/2608.09537"
+  },
+  {
+    "id": "shiqin-nie",
+    "group": "intern",
+    "name": "Shiqin Nie",
+    "en": "Shiqin Nie",
+    "period": "2026.03",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "共同一作：VERDI（2026.08）",
+    "highlightEn": "Co-first author: VERDI (2026.08)",
+    "highlightSource": "https://arxiv.org/abs/2608.09537"
+  },
+  {
+    "id": "boshi-zhang",
+    "group": "intern",
+    "name": "Boshi Zhang",
+    "en": "Boshi Zhang",
+    "period": "2025.12",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：EvoWorld（2026.05）",
+    "highlightEn": "First author: EvoWorld (2026.05)"
+  },
+  {
+    "id": "kunwei-wu",
+    "group": "intern",
+    "name": "Kunwei Wu",
+    "en": "Kunwei Wu",
+    "period": "2026.04",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：LPA-CWM（2026.08）",
+    "highlightEn": "First author: LPA-CWM (2026.08)",
+    "highlightSource": "https://arxiv.org/abs/2609.14073"
+  },
+  {
+    "id": "jiajun-liu",
+    "group": "intern",
+    "name": "Jiajun Liu",
+    "en": "Jiajun Liu",
+    "period": "2026.04",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：RoboCoach（2026.09）",
+    "highlightEn": "First author: RoboCoach (2026.09)",
+    "highlightSource": "https://arxiv.org/abs/2609.39685"
+  },
+  {
+    "id": "shuwei-wang",
+    "group": "intern",
+    "name": "Shuwei Wang",
+    "en": "Shuwei Wang",
+    "period": "2026.05",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：哈密顿世界模型 RL（2026.09）",
+    "highlightEn": "First author: Hamiltonian world model RL (2026.09)",
+    "highlightSource": "https://arxiv.org/abs/2610.35468"
+  },
+  {
+    "id": "haoxiang-huang",
+    "group": "intern",
+    "name": "Haoxiang Huang",
+    "en": "Haoxiang Huang",
+    "period": "2026.06",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：HamiFormer（2026.09）",
+    "highlightEn": "First author: HamiFormer (2026.09)",
+    "highlightSource": "https://arxiv.org/abs/2609.32838"
+  },
+  {
+    "id": "boyao-yang",
+    "group": "intern",
+    "name": "Boyao Yang",
+    "en": "Boyao Yang",
+    "period": "2026.06",
+    "periodSource": "崔森个人主页成员名单",
+    "membershipSource": "https://sencui-thu.github.io/zh.html#people",
+    "highlight": "一作：I-HWM（AAAI 2027）",
+    "highlightEn": "First author: I-HWM (AAAI 2027)"
   }
 ];

@@ -15,7 +15,7 @@ const sectionEntries=Object.entries(dict).filter(([key])=>key!=='search').map(([
 });
 const searchIndex=sectionEntries.concat(Object.entries(allContent).flatMap(([section,items])=>items.map(item=>{
  const labels=[item.title,item.zh,item.shortEn,item.en,item.name].filter(Boolean).join(' ');
- const extra=[item.summary,item.summaryEn,...(item.paragraphs||[]).flat(),item.focus,item.focusEn,item.authors,item.venue,item.date,item.year,item.reference,item.titleEn,item.email,item.period,item.destination,item.destinationEn,item.school,item.college,item.grade,
+ const extra=[item.summary,item.summaryEn,...(item.paragraphs||[]).flat(),item.focus,item.focusEn,item.authors,item.venue,item.date,item.year,item.reference,item.titleEn,item.email,item.period,item.destination,item.destinationEn,item.highlight,item.highlightEn,item.school,item.college,item.grade,
    item.phone,item.graduation,item.defenseYear,...(item.degreeHistory||[]).flatMap(d=>[d.degree,d.thesis,d.advisor]),item.affiliation,item.affiliationEn,...(groups[item.group]||[]),...(types[item.type]||[]),...(item.photos||[]).flatMap(p=>[p.caption,p.en]),...dict[section]].filter(Boolean).join(' ');
  const body=searchable(labels+' '+extra);
  return {section,item,label:searchable(labels),body,words:body.match(/[a-z0-9]+/g)||[]};
@@ -47,7 +47,7 @@ function searchURL(query,page=1,size=25) {
 function searchResult({section,item}) {
   let detail='';
   if(section==='papers')detail=[item.venue,item.year,item.authors].filter(Boolean).join(' · ');
-  else if(section==='people' && item.id)detail=[t(...groups[item.group]),t(item.title,item.titleEn),t(item.destination,item.destinationEn)].filter(Boolean).join(' · ');
+  else if(section==='people' && item.id)detail=[t(...groups[item.group]),t(item.title,item.titleEn),t(item.destination,item.destinationEn)||t(item.highlight,item.highlightEn)].filter(Boolean).join(' · ');
   else detail=summary(item)||stamp(item.date);
   return `<a class="result" href="${href(section,item.id)}"><small>${sectionName(section)}</small><div><b>${e(itemTitle(item,section))}</b>${detail?'<p>'+e(detail)+'</p>':''}</div></a>`;
 }
