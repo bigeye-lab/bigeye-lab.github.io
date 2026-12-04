@@ -37,7 +37,7 @@ window.MILESTONES = [
   },
   {
     year: "2026", title: ["大眼睛（深圳）实验室成立", "BIGEYE (Shenzhen) Laboratory established"],
-    detail: ["崔森任清华大学助理教授，\n负责大眼睛深圳实验室。", "Sen Cui heads BIGEYE Shenzhen\nas an assistant professor at Tsinghua."],
+    detail: ["崔森任清华大学助理教授、智源学者，\n负责大眼睛深圳实验室。", "Sen Cui heads BIGEYE Shenzhen as\nan assistant professor and BAAI Scholar."],
     url: "#/news/website-renewal"
   }
 ];
@@ -66,8 +66,8 @@ window.NEWS = [{
       "The lab later began studying semi-supervised learning, which uses a small set of labelled examples alongside a larger set of unlabelled data. In 2011, Fei Wang received a national doctoral dissertation award for his work on graph-based semi-supervised learning under Zhang’s supervision. Zhang was serving as director of the Institute of Information Processing when he was named an [IEEE Fellow in the Class of 2018](https://www.rd.tsinghua.edu.cn/info/1054/1497.htm) for contributions to semi-supervised learning in signal processing. Recent research also covers few-shot learning, causal learning and reasoning in large models."
     ],
     [
-      "[崔森](https://sencui-thu.github.io/zh.html)于 2024 年在张长水指导下获得博士学位，随后以水木学者身份在清华继续从事研究。2026 年，他受聘为清华大学深圳国际研究生院助理研究员，负责实验室在深圳的科研指导。深圳团队是大眼睛实验室的核心组成部分，与北京团队共同开展世界模型与具身智能研究。崔森也与清华大学交叉信息研究院、清华大学人工智能学院、北京智源人工智能研究院、北京通用人工智能研究院等机构的研究人员开展合作。",
-      "[Sen Cui](https://sencui-thu.github.io/) earned his doctorate under Zhang in 2024 and continued his research at Tsinghua as a Shuimu Scholar. In 2026, he joined Tsinghua Shenzhen International Graduate School as an assistant researcher. He leads research supervision in Shenzhen. The Shenzhen team is an integral part of BIGEYE and works with the Beijing team on world models and embodied AI. Among Cui’s collaborators are researchers at Tsinghua’s Institute for Interdisciplinary Information Sciences and College of AI, the Beijing Academy of Artificial Intelligence, and the Beijing Institute for General Artificial Intelligence."
+      "[崔森](https://sencui-thu.github.io/zh.html)于 2024 年在张长水指导下获得博士学位，随后以智源学者身份继续从事研究。2026 年，他受聘为清华大学助理教授，负责实验室在深圳的科研工作。深圳团队是大眼睛实验室的核心组成部分，与北京团队共同开展世界模型与具身智能研究。崔森也与清华大学交叉信息研究院、清华大学人工智能学院、北京智源人工智能研究院、北京通用人工智能研究院等机构的研究人员开展合作。",
+      "[Sen Cui](https://sencui-thu.github.io/) earned his doctorate under Zhang in 2024 and continued his research as a BAAI Scholar. In 2026, he joined Tsinghua University as an assistant professor and leads the lab’s work in Shenzhen. The Shenzhen team is an integral part of BIGEYE and works with the Beijing team on world models and embodied AI. Among Cui’s collaborators are researchers at Tsinghua’s Institute for Interdisciplinary Information Sciences and College of AI, the Beijing Academy of Artificial Intelligence, and the Beijing Institute for General Artificial Intelligence."
     ],
     [
       "截至 2026 年 11 月，新版[校友名录](#/people/alumni)收录了 54 位硕士毕业生、51 位博士毕业生和 6 位出站博士后的资料。在实验室先后取得硕士、博士学位的校友按最高学位统计。[论文目录](#/papers)共收录 449 条期刊和会议论文记录。",
