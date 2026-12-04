@@ -8,6 +8,7 @@ window.PARTNERS = [
   {mark: "shlab.png", name: ["上海人工智能实验室", "Shanghai Artificial Intelligence Laboratory"], url: "https://www.shlab.org.cn/"},
   {mark: "iiis.png", name: ["清华大学交叉信息研究院", "Institute for Interdisciplinary Information Sciences, Tsinghua University"], url: "https://iiis.tsinghua.edu.cn/"},
   {mark: "collegeai.png", name: ["清华大学人工智能学院", "College of AI, Tsinghua University"], url: "https://collegeai.tsinghua.edu.cn/"},
+  {mark: "sic.png", name: ["清华大学集成电路学院", "School of Integrated Circuits, Tsinghua University"], url: "https://www.sic.tsinghua.edu.cn/"},
   {mark: "riken.svg", name: ["日本理化学研究所", "RIKEN"], url: "https://www.riken.jp/"},
   {mark: "slai.png", name: ["深圳河套学院", "Shenzhen Loop Area Institute"], url: "https://www.slai.edu.cn/"},
   {mark: "bza.png", name: ["北京中关村学院", "Zhongguancun Academy"], url: "https://www.bza.edu.cn/"},
