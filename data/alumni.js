@@ -182,9 +182,9 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=247988"
       }
     ],
-    "destination": "曾负责京东搜索广告排序模型研发",
-    "destinationEn": "Led search-ad ranking model development at JD.com",
-    "destinationSource": "https://blog.51cto.com/u_15060460/2673457",
+    "destination": "快手，研究员；曾负责京东搜索广告排序模型研发",
+    "destinationEn": "Researcher at Kuaishou; previously led search-ad ranking model development at JD.com",
+    "destinationSource": "实验室提供",
     "destinationIdentitySource": "https://www.kdd.org/kdd2020/accepted-papers/view/category-specific-cnn-for-visual-aware-ctr-prediction-at-jd.html"
   },
   {
@@ -203,7 +203,10 @@ window.ALUMNI = [
         "thesis": "胶囊网络的结构改进与鲁棒性研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=249158"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "hongsheng-zhang",
@@ -1151,7 +1154,10 @@ window.ALUMNI = [
     "graduationSource": "实验室提供的毕业年份",
     "source": "https://proceedings.mlr.press/v267/wuerkaixi25a.html",
     "email": "wekxabdk21@mails.tsinghua.edu.cn",
-    "emailSource": "https://doi.org/10.1145/3779442"
+    "emailSource": "https://doi.org/10.1145/3779442",
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "ziang-li",
@@ -1198,7 +1204,10 @@ window.ALUMNI = [
         "thesis": "基于语言模型的半结构化自然语言推理方法研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=304033"
       }
-    ]
+    ],
+    "destination": "字节跳动，研究员",
+    "destinationEn": "Researcher, ByteDance",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "sen-cui-phd",
@@ -1264,7 +1273,10 @@ window.ALUMNI = [
         "thesis": "少量标注数据下的叶脉图像分割算法研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=294790"
       }
-    ]
+    ],
+    "destination": "华为，研究员",
+    "destinationEn": "Researcher, Huawei",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "changming-xiao",
@@ -1544,7 +1556,10 @@ window.ALUMNI = [
         "thesis": "健康医疗中预测学习的几个问题",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=250482"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "chengzhe-yan",
@@ -1812,9 +1827,9 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=200629"
       }
     ],
-    "destination": "快手高级副总裁、可灵 AI 事业部负责人",
-    "destinationEn": "Senior Vice President of Kuaishou and Head of Kling AI",
-    "destinationSource": "https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/yangshijiaodianfangtanjujiaoshoucuo"
+    "destination": "快手高级副总裁、可灵 AI 公司 CEO",
+    "destinationEn": "Senior Vice President of Kuaishou; CEO of Kling AI",
+    "destinationSource": "https://www.jiemian.com/article/15164197.html"
   },
   {
     "id": "shouchun-chen",
