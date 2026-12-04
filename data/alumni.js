@@ -1294,7 +1294,10 @@ window.ALUMNI = [
         "thesis": "文本和图像模态的细粒度对齐方法研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=294991"
       }
-    ]
+    ],
+    "destination": "华为，研究员",
+    "destinationEn": "Researcher, Huawei",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "xintong-yu",
@@ -1312,7 +1315,10 @@ window.ALUMNI = [
         "thesis": "对话问答中的代词指代消解及其应用",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277345"
       }
-    ]
+    ],
+    "destination": "百度，研究员",
+    "destinationEn": "Researcher, Baidu",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "haipeng-zhang",
@@ -1330,7 +1336,10 @@ window.ALUMNI = [
         "thesis": "解耦表征学习及其应用",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=287814"
       }
-    ]
+    ],
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "weishen-pan",
