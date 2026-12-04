@@ -171,7 +171,7 @@ function home(){
  <div id="item-overview" class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室，由自动化系张长水教授领衔。','Professor Changshui Zhang of the Department of Automation leads BIGEYE at Tsinghua University.')}</p></div>
  ${historyTimeline()}
  <div class="overview-grid" id="item-overview-cards">
- <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('核心导师','Faculty mentors')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside>
+ <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('导师','Faculty')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside>
  <div class="minis">
    ${miniCard('people',memberRows)}
    ${miniCard('papers',paperRows)}
