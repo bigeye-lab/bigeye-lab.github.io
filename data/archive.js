@@ -12,11 +12,8 @@ window.ARCHIVE = {
       "title": "生物特征识别核心技术与关键问题研究",
       "en": "Core technologies and research questions in biometric recognition",
       "date": "",
-      "summary": "旧站项目编号 2001AA114190",
-      "summaryEn": "Archive project ID 2001AA114190",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "2001AA114190",
       "archiveGroup": 1
     },
     {
@@ -48,11 +45,8 @@ window.ARCHIVE = {
       "title": "图书借阅网络中的几个关键问题的研究",
       "en": "Key questions in library borrowing networks",
       "date": "",
-      "summary": "旧站项目编号 jc2003031",
-      "summaryEn": "Archive project ID jc2003031",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "jc2003031",
       "archiveGroup": 1
     },
     {
@@ -96,11 +90,8 @@ window.ARCHIVE = {
       "title": "用人脸识别方法实现的计算机自动登录系统",
       "en": "Automatic computer login using face recognition",
       "date": "",
-      "summary": "旧站项目编号 863-306-03-01-3",
-      "summaryEn": "Archive project ID 863-306-03-01-3",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "863-306-03-01-3",
       "archiveGroup": 1
     },
     {
@@ -120,11 +111,8 @@ window.ARCHIVE = {
       "title": "主动学习和半监督学习的理论和应用的研究",
       "en": "Theory and applications of active and semi-supervised learning",
       "date": "",
-      "summary": "旧站项目编号 60475001",
-      "summaryEn": "Archive project ID 60475001",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "60475001",
       "archiveGroup": 1
     },
     {
@@ -132,11 +120,8 @@ window.ARCHIVE = {
       "title": "基于感知学习的大型全局图像语义解译系统",
       "en": "Large-scale global semantic image interpretation through perceptual learning",
       "date": "",
-      "summary": "旧站项目编号 60475001",
-      "summaryEn": "Archive project ID 60475001",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "60475001",
       "archiveGroup": 2
     },
     {
@@ -144,11 +129,8 @@ window.ARCHIVE = {
       "title": "基于计算机视觉的设施园艺作物病害的自动诊断识别技术",
       "en": "Computer vision for disease diagnosis in protected horticultural crops",
       "date": "",
-      "summary": "旧站项目编号 2006AA102210",
-      "summaryEn": "Archive project ID 2006AA102210",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "2006AA102210",
       "archiveGroup": 2
     },
     {
