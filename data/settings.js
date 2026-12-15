@@ -77,27 +77,23 @@ window.NEWS = [{
   ]
 }, {
   id: "aaai-2027",
-  title: "实验室两项研究工作被 AAAI 2027 录用",
-  en: "Two BIGEYE research works accepted at AAAI 2027",
+  title: "实验室两项研究工作被 AAAI 2027 接收",
+  en: "Two BIGEYE research works accepted by AAAI 2027",
   date: "2026-12",
-  summary: "ElasticTTT 与 I-HWM 被 AAAI 2027 录用。",
-  summaryEn: "ElasticTTT and I-HWM have been accepted at AAAI 2027.",
+  summary: "ElasticTTT 与 I-HWM 被 AAAI 2027 接收。",
+  summaryEn: "ElasticTTT and I-HWM have been accepted by AAAI 2027.",
   paragraphs: [
     [
-      "2026 年 12 月，实验室两项研究工作被 AAAI 2027 录用。",
-      "In December 2026, two BIGEYE research works were accepted at AAAI 2027."
+      "2026 年 12 月，实验室两项研究工作被 AAAI 2027 接收。",
+      "In December 2026, two BIGEYE research works were accepted by AAAI 2027."
     ],
     [
-      "论文 [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt) 由 Yueyi Liu、Chi Zhang、崔森和 Miao Liu 合作完成，研究视频编辑中的测试时微调。",
-      "The paper [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt), by Yueyi Liu, Chi Zhang, Sen Cui and Miao Liu, studies test-time tuning for video editing."
+      "我们的工作 [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt) 被 AAAI 2027 接收。",
+      "Our work [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt) has been accepted by AAAI 2027."
     ],
     [
-      "论文 I-HWM: Identifiable Phase Space for Hamiltonian World Models 由 Boyao Yang、Jin Li、崔森和张长水合作完成，研究哈密顿世界模型的可辨识相空间。",
-      "The paper I-HWM: Identifiable Phase Space for Hamiltonian World Models, by Boyao Yang, Jin Li, Sen Cui and Changshui Zhang, studies identifiable phase space for Hamiltonian world models."
-    ],
-    [
-      "更多信息见[崔森个人主页](https://sencui-thu.github.io/zh.html#news)。",
-      "More details are available on [Sen Cui’s homepage](https://sencui-thu.github.io/#news)."
+      "我们的工作 I-HWM: Identifiable Phase Space for Hamiltonian World Models 被 AAAI 2027 接收。",
+      "Our work I-HWM: Identifiable Phase Space for Hamiltonian World Models has been accepted by AAAI 2027."
     ]
   ]
 }];
