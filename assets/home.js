@@ -205,8 +205,9 @@ function historyTimeline() {
           <path class="history-line" d="${arc(12, lastX)}"/>
           <path class="history-ascent" d="${arc(lastX, peakX)}"/>
         </svg>
-        <ol style="--columns:${milestones.length}">${milestones.map(({year, title, detail, url},i) => `<li style="--step:${i}; --offset:${heightAt(markerX(i))}px">
+        <ol style="--columns:${milestones.length}">${milestones.map(({year, title, detail, image, imageAlt, imageAltEn, url},i) => `<li style="--step:${i}; --offset:${heightAt(markerX(i))}px"${image?' class="has-art"':''}>
           <span class="milestone-year">${e(year)}</span>
+          ${image?`<figure class="milestone-art"><img src="${safeURL(image)}" alt="${e(t(imageAlt,imageAltEn))}" loading="lazy" decoding="async"></figure>`:''}
           <h3>${referencedText(url,t(...title))}</h3>
           <p>${e(t(...detail))}</p>
         </li>`).join('')}</ol>

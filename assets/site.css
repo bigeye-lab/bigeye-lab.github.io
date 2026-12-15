@@ -447,6 +447,20 @@ input[type="search"]::-webkit-search-cancel-button {-webkit-appearance:none;disp
 }
 .milestone-year {display: block; color: var(--purple); font: 500 2.3rem/42px var(--sans); font-variant-numeric: tabular-nums}
 .lab-history h3 {margin: 27px 0 .5rem; font: 500 1.1rem/1.5 var(--sans)}
+.lab-history li.has-art h3 {margin-top: 14px}
+.milestone-art {
+  width: min(72%, 168px);
+  aspect-ratio: 3 / 2;
+  margin: 30px auto 6px;
+  padding: 4px;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #e6dcea;
+  border-radius: 2px;
+  box-shadow: 0 6px 16px #38234a10;
+  overflow: hidden;
+}
+.milestone-art img {display: block; width: 100%; height: 100%; object-fit: cover; object-position: center}
 .lab-history a:hover {text-decoration: underline; text-underline-offset: .21em}
 .lab-history p {width: fit-content; max-width: 100%; margin-inline: auto; white-space: pre-line; font-size: .94rem; line-height: 1.75; color: var(--muted)}
 .history-window.reveal-ready.entering {animation: none}
@@ -672,6 +686,8 @@ body:is([data-section="news"],[data-section="search"]) #foot {margin-top: auto}
   .lab-history li::after {top: 21px; left: -6.5px; box-shadow: 0 0 0 3px #fdfcfd}
   .milestone-year {font-size: 1.6rem; line-height: 1.15}
   .lab-history h3 {margin: 5px 0 6px; font-size: 1rem}
+  .lab-history li.has-art h3 {margin-top: 10px}
+  .milestone-art {width: min(72%, 180px); margin: 26px 0 8px}
   .lab-history p {width: auto; margin-inline: 0; text-align: left; font-size: .9rem}
 }
 
