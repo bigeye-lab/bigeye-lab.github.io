@@ -50,54 +50,9 @@ window.ARCHIVE = {
       "archiveGroup": 1
     },
     {
-      "id": "face-algorithms",
-      "title": "人脸识别算法",
-      "en": "Face recognition algorithms",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 1
-    },
-    {
-      "id": "fingerprints",
-      "title": "指纹自动识别系统",
-      "en": "Automatic fingerprint identification",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 1
-    },
-    {
       "id": "circuit-inspection",
       "title": "工业线路板自动检测",
       "en": "Automated inspection of industrial circuit boards",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 1
-    },
-    {
-      "id": "face-login",
-      "title": "用人脸识别方法实现的计算机自动登录系统",
-      "en": "Automatic computer login using face recognition",
-      "date": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "archiveGroup": 1
-    },
-    {
-      "id": "face-recognition",
-      "title": "人脸自动识别",
-      "en": "Automatic face recognition",
       "date": "",
       "summary": "",
       "summaryEn": "",
@@ -122,63 +77,6 @@ window.ARCHIVE = {
       "date": "",
       "image": "",
       "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "archiveGroup": 2
-    },
-    {
-      "id": "crop-diagnosis",
-      "title": "基于计算机视觉的设施园艺作物病害的自动诊断识别技术",
-      "en": "Computer vision for disease diagnosis in protected horticultural crops",
-      "date": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "archiveGroup": 2
-    },
-    {
-      "id": "graph-learning",
-      "title": "图上的机器学习算法及其应用的研究",
-      "en": "Machine learning on graphs and its applications",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 2
-    },
-    {
-      "id": "gaussian-processes",
-      "title": "高斯过程半监督学习的理论研究",
-      "en": "Theory of semi-supervised learning with Gaussian processes",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 2
-    },
-    {
-      "id": "image-classification",
-      "title": "数字图像的自动分类",
-      "en": "Automatic classification of digital images",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
-      "archiveGroup": 2
-    },
-    {
-      "id": "dataset-tools",
-      "title": "用于评价图像识别系统质量的图像数据库构建工具的研发",
-      "en": "Tools for building image databases to evaluate recognition systems",
-      "date": "",
-      "summary": "",
-      "summaryEn": "",
-      "image": "",
-      "url": "https://bigeye.au.tsinghua.edu.cn/Projects.html",
-      "reference": "",
       "archiveGroup": 2
     }
   ],
