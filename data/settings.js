@@ -75,4 +75,29 @@ window.NEWS = [{
       "For more than three decades, BIGEYE has moved forward through the sustained efforts of each generation of students and faculty. Our warmest wishes go to every alumnus who studied or worked here; may you continue to shine in your own fields. To those just joining us: may you sharpen your skills here and find questions worth pursuing for years to come. The lab will carry this accumulated experience and love of research forward."
     ]
   ]
+}, {
+  id: "aaai-2027",
+  title: "实验室两项研究工作被 AAAI 2027 录用",
+  en: "Two BIGEYE research works accepted at AAAI 2027",
+  date: "2026-12",
+  summary: "ElasticTTT 与 I-HWM 被 AAAI 2027 录用。",
+  summaryEn: "ElasticTTT and I-HWM have been accepted at AAAI 2027.",
+  paragraphs: [
+    [
+      "2026 年 12 月，实验室两项研究工作被 AAAI 2027 录用。",
+      "In December 2026, two BIGEYE research works were accepted at AAAI 2027."
+    ],
+    [
+      "论文 [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt) 由 Yueyi Liu、Chi Zhang、崔森和 Miao Liu 合作完成，研究视频编辑中的测试时微调。",
+      "The paper [ElasticTTT: Prior-Preserving Test-Time Tuning for Video Editing](#/papers/elasticttt), by Yueyi Liu, Chi Zhang, Sen Cui and Miao Liu, studies test-time tuning for video editing."
+    ],
+    [
+      "论文 I-HWM: Identifiable Phase Space for Hamiltonian World Models 由 Boyao Yang、Jin Li、崔森和张长水合作完成，研究哈密顿世界模型的可辨识相空间。",
+      "The paper I-HWM: Identifiable Phase Space for Hamiltonian World Models, by Boyao Yang, Jin Li, Sen Cui and Changshui Zhang, studies identifiable phase space for Hamiltonian world models."
+    ],
+    [
+      "更多信息见[崔森个人主页](https://sencui-thu.github.io/zh.html#news)。",
+      "More details are available on [Sen Cui’s homepage](https://sencui-thu.github.io/#news)."
+    ]
+  ]
 }];
