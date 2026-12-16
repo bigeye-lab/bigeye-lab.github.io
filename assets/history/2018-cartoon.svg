@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="2018 年张长水当选 IEEE Fellow 卡通插画">
+  <defs>
+    <style>
+      .out{stroke:#35263f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+      .thin{stroke:#35263f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f1c9a7}
+      .purple{fill:#6d4c7e}
+      .deep{fill:#3f3b5c}
+      .lav{fill:#d9c6e3}
+      .gold{fill:#d9a441}
+      .teal{fill:#4f7f7b}
+      .cream{fill:#fffaf3}
+      .paper{fill:#fbf5ec}
+      .globe{fill:#4c5f8a}
+    </style>
+    <g id="eye">
+      <path d="M-44 0 Q0 -32 44 0 Q0 32 -44 0Z" class="cream thin"/>
+      <circle cx="0" cy="0" r="16" class="teal thin"/>
+      <circle cx="0" cy="0" r="7" class="gold"/>
+      <circle cx="6" cy="-6" r="4" class="cream"/>
+    </g>
+  </defs>
+  <rect width="900" height="600" class="paper"/>
+  <circle cx="618" cy="268" r="334" fill="#f2e6f3"/>
+  <circle cx="120" cy="500" r="150" fill="#f6eadf" opacity=".7"/>
+
+  <!-- globe and honor medal -->
+  <g>
+    <circle cx="240" cy="340" r="152" class="globe out"/>
+    <g fill="none" stroke="#f2e8f4" stroke-width="4" opacity=".72">
+      <ellipse cx="240" cy="340" rx="73" ry="152"/>
+      <ellipse cx="240" cy="340" rx="124" ry="152"/>
+      <path d="M88 278H392M88 340H392M88 402H392"/>
+    </g>
+    <circle cx="240" cy="430" r="70" class="gold out"/>
+    <circle cx="240" cy="430" r="54" class="deep thin"/>
+    <path d="M240 380l16 34 37 6-27 27 6 37-32-18-32 18 6-37-27-27 37-6z" class="gold thin"/>
+  </g>
+
+  <!-- professor -->
+  <g>
+    <path d="M486 600V456Q486 396 660 382Q852 396 900 470V600Z" class="deep out"/>
+    <path d="M594 394L660 486L726 394Z" class="cream thin"/>
+    <path d="M650 420h20l10 100-20 24-20-24z" class="gold thin"/>
+    <path d="M586 402L646 480M734 402L674 480" stroke="#6d4c7e" stroke-width="5" stroke-linecap="round" opacity=".65" fill="none"/>
+    <path d="M738 434l18-14 18 14-6 20h-24z" class="cream thin"/>
+    <rect x="626" y="326" width="68" height="80" rx="30" class="skin thin"/>
+    <ellipse cx="556" cy="276" rx="16" ry="21" class="skin thin"/>
+    <ellipse cx="764" cy="276" rx="16" ry="21" class="skin thin"/>
+    <ellipse cx="660" cy="264" rx="94" ry="116" class="skin out"/>
+    <path d="M562 270Q554 144 660 142Q768 144 758 270Q738 196 660 196Q582 196 562 270Z" fill="#2b2228" class="out"/>
+    <ellipse cx="574" cy="238" rx="16" ry="34" fill="#b9afb7" class="thin"/>
+    <ellipse cx="746" cy="238" rx="16" ry="34" fill="#b9afb7" class="thin"/>
+    <path d="M628 178q32-18 66-4" stroke="#b9afb7" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M612 218q48-10 96 0M620 232q40-8 80 0" stroke="#c59a7e" stroke-width="3" stroke-linecap="round" opacity=".45" fill="none"/>
+    <circle cx="626" cy="264" r="6" fill="#2b2228"/>
+    <circle cx="694" cy="264" r="6" fill="#2b2228"/>
+    <path d="M610 240q14-8 28 0M682 240q14-8 28 0" class="thin"/>
+    <path d="M660 276q7 10 0 18" class="thin" fill="none"/>
+    <path d="M638 302q22 18 44 0" class="thin" fill="none"/>
+    <path d="M622 326q12 8 24 0M690 326q12 8 24 0" stroke="#a77d63" stroke-width="3" stroke-linecap="round" opacity=".55" fill="none"/>
+    <ellipse cx="592" cy="302" rx="12" ry="7" fill="#e7a39a" opacity=".28"/>
+    <ellipse cx="730" cy="302" rx="12" ry="7" fill="#e7a39a" opacity=".28"/>
+  </g>
+
+  <!-- desk and books -->
+  <g>
+    <rect x="28" y="520" width="844" height="80" rx="16" fill="#c9a37d" class="out"/>
+    <rect x="28" y="520" width="844" height="20" rx="10" class="cream out"/>
+    <rect x="760" y="490" width="112" height="28" rx="6" class="teal thin"/>
+    <rect x="776" y="464" width="82" height="26" rx="5" class="purple thin"/>
+    <rect x="792" y="440" width="56" height="24" rx="4" class="gold thin"/>
+  </g>
+
+  <!-- celebration stars -->
+  <g class="gold" opacity=".85">
+    <path d="M480 118l7 15 17 2-12 12 3 17-15-8-16 8 3-17-12-12 17-2z"/>
+    <path d="M820 120l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/>
+    <circle cx="570" cy="96" r="5"/>
+  </g>
+</svg>

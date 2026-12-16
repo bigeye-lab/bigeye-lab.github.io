@@ -19,46 +19,41 @@ window.MILESTONES = [
   {
     year: "1992", title: ["张长水留校任教", "Zhang joins the faculty"],
     detail: ["7 月获清华大学博士学位，\n同月留校，在自动化系任讲师。", "After his doctorate in July,\nZhang joined as a lecturer."],
-    image: "assets/history/1992-changshui-zhang.webp",
-    imageAlt: "张长水留校任教时期的旧照",
-    imageAltEn: "Changshui Zhang in his early teaching years",
-    imageSource: "https://bigeye.au.tsinghua.edu.cn/Introduction.html",
+    image: "assets/history/1992-cartoon.svg",
+    imageAlt: "1992 年张长水留校任教的卡通插画",
+    imageAltEn: "Cartoon illustration of Changshui Zhang joining the faculty in 1992",
     url: "https://bigeye.au.tsinghua.edu.cn/Introduction.html"
   },
   {
     year: "1996", title: ["第一篇硕士论文", "First master’s thesis"],
     detail: ["宋扬、贾玮在张长水指导下，\n研究人脸图像压缩与人脸检测。", "Yang Song and Wei Jia studied\nface compression and detection."],
-    image: "assets/history/1996-thesis-record.webp",
-    imageAlt: "宋扬 1996 年硕士论文《人脸图像的压缩》的学位论文记录",
-    imageAltEn: "Degree-thesis record for Song Yang’s 1996 master’s thesis, Face Image Compression",
-    imageSource: "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=191006",
+    image: "assets/history/1996-cartoon.svg",
+    imageAlt: "1996 年实验室第一篇硕士论文的卡通插画：两位学生与论文",
+    imageAltEn: "Cartoon illustration of the lab’s first master’s thesis in 1996, with two students and an open thesis",
     url: "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=191006"
   },
   {
     year: "2011", title: ["第一篇全国优秀博士论文", "First national excellent doctoral dissertation"],
     detail: ["张长水指导的博士生王飞，\n以图上半监督学习研究获奖。", "Fei Wang won for his work on\nsemi-supervised graph learning."],
-    image: "assets/archive/group-portrait.webp",
-    imageAlt: "实验室师生聚餐合影",
-    imageAltEn: "A lab dinner group portrait",
-    imageSource: "https://bigeye.au.tsinghua.edu.cn/photos.html",
+    image: "assets/history/2011-cartoon.svg",
+    imageAlt: "2011 年实验室第一篇全国优秀博士论文的卡通插画：博士毕业生与证书",
+    imageAltEn: "Cartoon illustration of the lab’s first national excellent doctoral dissertation in 2011, with a graduate and certificate",
     url: "https://www.tsinghua.org.cn/info/1012/3078.htm"
   },
   {
     year: "2018", title: ["张长水当选 IEEE Fellow", "Changshui Zhang elected IEEE Fellow"],
     detail: ["张长水因在信号处理中应用\n半监督学习而当选 IEEE 会士。", "Zhang applied semi-supervised\nlearning to signal processing."],
-    image: "assets/history/2018-changshui-zhang-ieee-fellow.webp",
-    imageAlt: "张长水 2018 年当选 IEEE Fellow 时的照片",
-    imageAltEn: "Changshui Zhang in 2018, when he was elected IEEE Fellow",
-    imageSource: "https://www.rd.tsinghua.edu.cn/info/1054/1497.htm",
+    image: "assets/history/2018-cartoon.svg",
+    imageAlt: "2018 年张长水当选 IEEE Fellow 的卡通插画：教授、地球仪与星章",
+    imageAltEn: "Cartoon illustration of Changshui Zhang’s 2018 IEEE Fellow election, with a professor, globe, and star medal",
     url: "https://www.rd.tsinghua.edu.cn/info/1054/1497.htm"
   },
   {
     year: "2026", title: ["大眼睛（深圳）实验室成立", "BIGEYE (Shenzhen) Laboratory established"],
     detail: ["崔森任清华大学助理教授、\n智源学者，负责深圳实验室。", "Sen Cui, assistant professor and\nBAAI Scholar; leads Shenzhen lab."],
-    image: "assets/history/2026-tsinghua-sigs.webp",
-    imageAlt: "清华大学深圳国际研究生院校园",
-    imageAltEn: "Tsinghua Shenzhen International Graduate School campus",
-    imageSource: "https://m.163.com/dy/article/JOI8K6A905169CDN.html",
+    image: "assets/history/2026-cartoon.svg",
+    imageAlt: "2026 年大眼睛（深圳）实验室成立的卡通插画：新实验楼与团队",
+    imageAltEn: "Cartoon illustration of the BIGEYE (Shenzhen) Laboratory’s founding in 2026, with a new lab building and team",
     url: "#/news/website-renewal"
   }
 ];

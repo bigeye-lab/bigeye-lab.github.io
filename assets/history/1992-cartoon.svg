@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="1992 年张长水留校任教卡通插画">
+  <defs>
+    <style>
+      .out{stroke:#35263f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+      .thin{stroke:#35263f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .chalk{stroke:#fbf5ec;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:none;opacity:.9}
+      .skin{fill:#f1c9a7}
+      .purple{fill:#6d4c7e}
+      .lav{fill:#d9c6e3}
+      .gold{fill:#d9a441}
+      .teal{fill:#4f7f7b}
+      .cream{fill:#fffaf3}
+      .paper{fill:#fbf5ec}
+    </style>
+    <g id="eye">
+      <path d="M-44 0 Q0 -32 44 0 Q0 32 -44 0Z" class="cream thin"/>
+      <circle cx="0" cy="0" r="16" class="teal thin"/>
+      <circle cx="0" cy="0" r="7" class="gold"/>
+      <circle cx="6" cy="-6" r="4" class="cream"/>
+    </g>
+  </defs>
+  <rect width="900" height="600" class="paper"/>
+  <circle cx="686" cy="246" r="330" fill="#f2e6f3"/>
+  <circle cx="130" cy="430" r="210" fill="#f6eadf" opacity=".7"/>
+
+  <!-- chalkboard -->
+  <g>
+    <rect x="38" y="66" width="464" height="316" rx="16" fill="#3f6a66" class="out"/>
+    <rect x="54" y="364" width="432" height="18" rx="9" fill="#2d4b49" class="out"/>
+    <g class="chalk">
+      <circle cx="142" cy="176" r="46"/>
+      <path d="M128 216h28v22h-28z"/>
+      <path d="M142 122v-22M112 132l-14-16M172 132l14-16M100 176h-20M184 176h20"/>
+      <path d="M268 288V156M268 288H444"/>
+      <path d="M268 250C306 240 326 190 362 208S410 168 438 178"/>
+      <circle cx="322" cy="182" r="9" fill="#fbf5ec"/>
+      <circle cx="384" cy="222" r="9" fill="#fbf5ec"/>
+      <path d="M322 182L384 222"/>
+    </g>
+  </g>
+
+  <!-- teacher bust -->
+  <g>
+    <path d="M496 600V430Q496 384 604 372Q712 360 816 380Q900 398 900 482V600Z" class="purple out"/>
+    <path d="M612 380L700 468L788 380Z" class="cream thin"/>
+    <path d="M690 412h22l10 78-21 24-21-24z" class="gold thin"/>
+    <rect x="668" y="306" width="64" height="82" rx="30" class="skin thin"/>
+    <ellipse cx="602" cy="260" rx="16" ry="21" class="skin thin"/>
+    <ellipse cx="802" cy="260" rx="16" ry="21" class="skin thin"/>
+    <ellipse cx="701" cy="246" rx="94" ry="112" class="skin out"/>
+    <path d="M614 246Q606 134 700 132Q796 134 790 246Q770 178 700 178Q630 178 614 246Z" fill="#2b2228" class="out"/>
+    <path d="M676 280Q700 296 724 280" class="thin" fill="none"/>
+    <circle cx="667" cy="246" r="6" fill="#2b2228"/>
+    <circle cx="737" cy="246" r="6" fill="#2b2228"/>
+    <path d="M650 222q14-8 28 0M726 222q14-8 28 0" class="thin"/>
+    <path d="M700 258q7 10 0 18" class="thin" fill="none"/>
+    <ellipse cx="632" cy="284" rx="12" ry="7" fill="#e7a39a" opacity=".3"/>
+    <ellipse cx="772" cy="284" rx="12" ry="7" fill="#e7a39a" opacity=".3"/>
+    <!-- hair texture -->
+    <path d="M642 174q42-30 94-20" stroke="#443640" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- desk -->
+  <g>
+    <rect x="28" y="508" width="874" height="96" rx="16" fill="#c9a37d" class="out"/>
+    <rect x="28" y="508" width="874" height="20" rx="10" class="cream out"/>
+    <rect x="62" y="470" width="190" height="28" rx="6" class="gold thin"/>
+    <rect x="82" y="442" width="150" height="28" rx="6" class="purple thin"/>
+    <rect x="108" y="414" width="100" height="28" rx="5" class="teal thin"/>
+    <use href="#eye" transform="translate(158 428) scale(.34)"/>
+    <path d="M804 408l-8 62M826 402v68M846 410l10 58" stroke="#fbf5ec" stroke-width="8" stroke-linecap="round"/>
+    <path d="M790 440h64v58q0 10-10 10h-44q-10 0-10-10z" class="gold thin"/>
+    <path d="M790 440h64" stroke="#35263f" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
