@@ -1536,8 +1536,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=250865"
       }
     ],
-    "destination": "以合肥工业大学软件学院署名，与张长水等在 ICML 2020 发表稀疏学习优化算法",
-    "destinationEn": "Co-authored an ICML 2020 paper on optimization for sparse learning with Changshui Zhang, affiliated with the School of Software at Hefei University of Technology",
+    "destination": "曾任，合肥工业大学，研究员",
+    "destinationEn": "Former Researcher, Hefei University of Technology",
     "destinationSource": "https://www.lamda.nju.edu.cn/conf/mla20/poster/07_10_poster.pdf"
   },
   {
@@ -1614,8 +1614,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=242557"
       }
     ],
-    "destination": "以滴滴 AI 实验室署名发表行程时间预测系统 CompactETA",
-    "destinationEn": "Published CompactETA, a travel-time prediction system, with a DiDi AI Labs affiliation",
+    "destination": "曾任，滴滴 AI 实验室，研究员",
+    "destinationEn": "Former Researcher, DiDi AI Labs",
     "destinationSource": "https://www.kdd.org/kdd2020/accepted-papers/view/compacteta-a-fast-inference-system-for-travel-time-prediction.html",
     "destinationIdentitySource": "https://scis.scichina.com/cn/2021/SSI-2020-0147.pdf"
   },
@@ -1636,8 +1636,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=232851"
       }
     ],
-    "destination": "以阿里巴巴署名合著深度兴趣网络（DIN）论文，用于广告点击率预测",
-    "destinationEn": "Co-authored Alibaba’s Deep Interest Network paper on click-through rate prediction",
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
     "destinationSource": "https://www.kdd.org/kdd2018/accepted-papers/view/deep-interest-network-for-click-through-rate-prediction",
     "destinationIdentitySource": "https://www.itdks.com/Home/Act/apply?id=2394"
   },
