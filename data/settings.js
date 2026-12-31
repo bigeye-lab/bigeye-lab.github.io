@@ -96,4 +96,33 @@ window.NEWS = [{
       "Our work I-HWM: Identifiable Phase Space for Hamiltonian World Models has been accepted by AAAI 2027."
     ]
   ]
+}, {
+  id: "iclr-2027",
+  title: "实验室四项研究工作被 ICLR 2027 接收",
+  en: "Four BIGEYE research works accepted by ICLR 2027",
+  date: "2026-12",
+  summary: "RoboCoach、Unifying Distributional Training for One-Step Visual Generation、StateCommit 与 HamiFormer 被 ICLR 2027 接收。",
+  summaryEn: "RoboCoach, Unifying Distributional Training for One-Step Visual Generation, StateCommit and HamiFormer have been accepted by ICLR 2027.",
+  paragraphs: [
+    [
+      "2026 年 12 月，实验室四项研究工作被 ICLR 2027 接收。",
+      "In December 2026, four BIGEYE research works were accepted by ICLR 2027."
+    ],
+    [
+      "我们的工作 [RoboCoach: World Models as Active Coaches for Compositional Robot Skills](#/papers/robocoach) 被 ICLR 2027 接收。",
+      "Our work [RoboCoach: World Models as Active Coaches for Compositional Robot Skills](#/papers/robocoach) has been accepted by ICLR 2027."
+    ],
+    [
+      "我们的工作 Unifying Distributional Training for One-Step Visual Generation 被 ICLR 2027 接收。",
+      "Our work Unifying Distributional Training for One-Step Visual Generation has been accepted by ICLR 2027."
+    ],
+    [
+      "我们的工作 Retaining History Is Not Maintaining State: StateCommit for Persistent World Models 被 ICLR 2027 接收。",
+      "Our work Retaining History Is Not Maintaining State: StateCommit for Persistent World Models has been accepted by ICLR 2027."
+    ],
+    [
+      "我们的工作 [HamiFormer: Dual-Expert Diffusion Fields with Affine Symplectic Maps](#/papers/hamiformer) 被 ICLR 2027 接收。",
+      "Our work [HamiFormer: Dual-Expert Diffusion Fields with Affine Symplectic Maps](#/papers/hamiformer) has been accepted by ICLR 2027."
+    ]
+  ]
 }];
