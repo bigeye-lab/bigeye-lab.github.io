@@ -86,8 +86,8 @@ window.ALUMNI = [
     "graduation": "2020",
     "email": "jinsheng13@foxmail.com",
     "contactSource": "https://luoping.me/author/sheng-jin/",
-    "destination": "赴香港大学攻读博士，后任商汤研究院研究科学家",
-    "destinationEn": "PhD at the University of Hong Kong, then Research Scientist at SenseTime Research",
+    "destination": "商汤研究院，研究科学家",
+    "destinationEn": "Research Scientist, SenseTime Research",
     "destinationSource": "https://jin-s13.github.io/"
   },
   {
@@ -133,8 +133,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=252922"
       }
     ],
-    "destination": "入选江苏省苏州中学数学竞赛教练员拟录用名单（2021 年）",
-    "destinationEn": "Selected for proposed appointment as a mathematics competition coach at Suzhou High School of Jiangsu Province (2021)",
+    "destination": "苏州中学，数学竞赛教练",
+    "destinationEn": "Mathematics Competition Coach, Suzhou High School",
     "destinationSource": "https://www.szzx1000.cn/e/action/ShowInfo.php?classid=33&id=9330",
     "destinationIdentitySource": "https://cn.linkedin.com/in/%E7%A3%8A%E5%85%8B-%E6%9C%B1-026707135"
   },
@@ -191,8 +191,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=247988"
       }
     ],
-    "destination": "快手，研究员；曾负责京东搜索广告排序模型研发",
-    "destinationEn": "Researcher at Kuaishou; previously led search-ad ranking model development at JD.com",
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
     "destinationSource": "实验室提供",
     "destinationIdentitySource": "https://www.kdd.org/kdd2020/accepted-papers/view/category-specific-cnn-for-visual-aware-ctr-prediction-at-jd.html"
   },
@@ -458,8 +458,8 @@ window.ALUMNI = [
     "email": "qianmingjie@gmail.com",
     "period": "2007.09 – 2010.07",
     "graduation": "2010.07",
-    "destination": "曾任微软高级应用科学家，研究搜索相关性",
-    "destinationEn": "Served as a senior applied scientist at Microsoft, working on search relevance",
+    "destination": "微软，高级应用科学家",
+    "destinationEn": "Senior Applied Scientist, Microsoft",
     "destinationSource": "https://sites.google.com/site/qianmingjie/"
   },
   {
@@ -482,8 +482,8 @@ window.ALUMNI = [
     "url": "https://csinpi.github.io/",
     "email": "shuochen@cs.cornell.edu",
     "graduation": "2010.07",
-    "destination": "获康奈尔大学计算机科学博士学位，曾任暴雪娱乐高级数据科学家",
-    "destinationEn": "Earned a Cornell PhD in computer science and served as a senior data scientist at Blizzard Entertainment",
+    "destination": "暴雪娱乐，高级数据科学家",
+    "destinationEn": "Senior Data Scientist, Blizzard Entertainment",
     "period": "2007.09 – 2010.07",
     "destinationSource": "https://csinpi.github.io/"
   },
@@ -492,8 +492,8 @@ window.ALUMNI = [
     "group": "mastersAlumni",
     "name": "贾扬清",
     "en": "Yangqing Jia",
-    "destination": "Caffe 深度学习框架作者，曾任英伟达副总裁",
-    "destinationEn": "Creator of Caffe and former Vice President at NVIDIA",
+    "destination": "英伟达，副总裁；Caffe 深度学习框架作者",
+    "destinationEn": "Vice President, NVIDIA; Creator of Caffe",
     "url": "https://daggerfs.com/",
     "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=187536",
     "membershipSource": "https://bigeye.au.tsinghua.edu.cn/members.html",
@@ -528,8 +528,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=188054"
       }
     ],
-    "destination": "获卡内基梅隆大学机器学习博士学位，曾任该系项目科学家",
-    "destinationEn": "Earned a PhD in machine learning at Carnegie Mellon and served as a project scientist in the department",
+    "destination": "卡内基梅隆大学，项目科学家",
+    "destinationEn": "Project Scientist, Carnegie Mellon University",
     "destinationSource": "https://www.cs.cmu.edu/~epxing/xing_cv_2014.pdf",
     "destinationIdentitySource": "https://www.ri.cmu.edu/event/talk-1-web-image-prediction-using-multivariate-point-processes-talk-2-towards-massive-multi-way-classification-structured-sparse-output-coding/"
   },
@@ -552,8 +552,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=173413"
       }
     ],
-    "destination": "获斯坦福大学电气工程硕士学位，并在该校继续攻读博士",
-    "destinationEn": "Earned an MS in electrical engineering at Stanford and continued there as a doctoral researcher",
+    "destination": "斯坦福大学，博士研究生",
+    "destinationEn": "PhD Student, Stanford University",
     "destinationSource": "https://mmlab.ie.cuhk.edu.hk/pdf/tangLCWWtpami11.pdf"
   },
   {
@@ -575,8 +575,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=173435"
       }
     ],
-    "destination": "赴普渡大学攻读计算机科学博士，后任职于 Facebook",
-    "destinationEn": "Pursued doctoral studies in computer science at Purdue and later worked at Facebook",
+    "destination": "Facebook，研究员",
+    "destinationEn": "Researcher, Facebook",
     "destinationSource": "https://www.linkedin.com/in/dan-zhang-19283328",
     "destinationIdentitySource": "https://www.sciencedirect.com/science/article/pii/S0031320309000892"
   },
@@ -613,8 +613,8 @@ window.ALUMNI = [
     "en": "Liang Xiong",
     "period": "",
     "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=173442",
-    "destination": "在卡内基梅隆大学完成研究生学习，后任 Facebook 研究科学家",
-    "destinationEn": "Joined Facebook as a research scientist after graduate study at Carnegie Mellon",
+    "destination": "Facebook，研究科学家",
+    "destinationEn": "Research Scientist, Facebook",
     "url": "https://www.cs.cmu.edu/~lxiong/",
     "membershipSource": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
     "defenseYear": "2008",
@@ -712,8 +712,8 @@ window.ALUMNI = [
     "url": "https://sites.google.com/site/yinglongxia/",
     "email": "yinglong.xia.2010@ieee.org",
     "graduation": "2006.07",
-    "destination": "曾任华为美国研究院 AI 与图计算平台首席架构师",
-    "destinationEn": "Served as chief architect for AI and graph platforms at Futurewei Technologies",
+    "destination": "华为美国研究院，首席架构师",
+    "destinationEn": "Chief Architect, Futurewei Technologies",
     "destinationSource": "https://ai.meta.com/people/309647938493272/yinglong-xia/",
     "destinationIdentitySource": "https://sites.google.com/site/yinglongxia/"
   },
@@ -888,8 +888,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=182812"
       }
     ],
-    "destination": "2011 年获马萨诸塞大学阿默斯特分校博士学位，毕业后加入雅虎",
-    "destinationEn": "Earned a doctorate at UMass Amherst in 2011 and joined Yahoo after graduation",
+    "destination": "雅虎，研究员",
+    "destinationEn": "Researcher, Yahoo",
     "destinationSource": "https://ciir.cs.umass.edu/irphds",
     "destinationIdentitySource": "https://citeseerx.ist.psu.edu/document?doi=8e8405cf4169dc1bf6d175911642ec510a3471dc&repid=rep1&type=pdf"
   },
@@ -914,8 +914,8 @@ window.ALUMNI = [
       }
     ],
     "email": "wangjingdong@outlook.com",
-    "destination": "加拿大工程院外籍院士，曾任百度计算机视觉首席科学家",
-    "destinationEn": "International Fellow of the Canadian Academy of Engineering and former Chief Scientist for Computer Vision at Baidu",
+    "destination": "百度，计算机视觉首席科学家；加拿大工程院外籍院士",
+    "destinationEn": "Chief Scientist for Computer Vision, Baidu; International Fellow of the Canadian Academy of Engineering",
     "destinationSource": "https://jingdongwang2017.github.io/index_cn.html",
     "destinationIdentitySource": "https://jingdongwang2017.github.io/CV_Jingdong_Wang.pdf"
   },
@@ -938,8 +938,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=151757"
       }
     ],
-    "destination": "曾任文远知行高精地图与定位技术执行总监",
-    "destinationEn": "Served as executive director of HD mapping and localization at WeRide",
+    "destination": "文远知行，高精地图与定位技术执行总监",
+    "destinationEn": "Executive Director of HD Mapping and Localization, WeRide",
     "destinationSource": "https://tech.ifeng.com/c/7mFGNxicbPM",
     "destinationIdentitySource": "https://bigeye.au.tsinghua.edu.cn/english/paper/XuX04FG_AMM.pdf"
   },
@@ -962,8 +962,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=151753"
       }
     ],
-    "destination": "曾任华东师范大学计算机学院教授、IBM 沃森研究中心研究员",
-    "destinationEn": "Served as a professor at East China Normal University and a researcher at IBM’s Watson Research Center",
+    "destination": "华东师范大学计算机学院，教授；IBM 沃森研究中心，研究员",
+    "destinationEn": "Professor, East China Normal University; Researcher, IBM Watson Research Center",
     "destinationSource": "https://bksy.ecnu.edu.cn/_upload/article/files/82/4b/d75429d54666b082a9272762a9ab/ccfece7c-0f8d-4b6e-a87c-b3a7532fc9a1.pdf",
     "destinationIdentitySource": "https://cs.fudan.edu.cn/1a/f8/c24259a269048/page.htm"
   },
@@ -988,8 +988,8 @@ window.ALUMNI = [
     ],
     "url": "https://create.nict.go.jp/en/people/tao-ban.html",
     "graduation": "2003",
-    "destination": "日本信息通信研究机构（NICT）首席高级研究员",
-    "destinationEn": "Chief Senior Researcher at Japan’s National Institute of Information and Communications Technology",
+    "destination": "日本信息通信研究机构（NICT），首席高级研究员",
+    "destinationEn": "Chief Senior Researcher, National Institute of Information and Communications Technology (NICT), Japan",
     "destinationSource": "https://create.nict.go.jp/en/people/tao-ban.html"
   },
   {
@@ -1012,8 +1012,8 @@ window.ALUMNI = [
       }
     ],
     "url": "https://people.csail.mit.edu/celiu/CV.html",
-    "destination": "Meta 生成式 AI 研究总监，IEEE Fellow",
-    "destinationEn": "AI Research Scientist Director at Meta GenAI and IEEE Fellow",
+    "destination": "Meta，生成式 AI 研究总监；IEEE Fellow",
+    "destinationEn": "Research Director, Meta GenAI; IEEE Fellow",
     "graduation": "2002",
     "destinationSource": "https://people.csail.mit.edu/celiu/",
     "destinationIdentitySource": "https://people.csail.mit.edu/celiu/CV.html"
@@ -1242,8 +1242,8 @@ window.ALUMNI = [
     "period": "2019 – 2024",
     "graduation": "2024",
     "email": "cuis@mail.tsinghua.edu.cn",
-    "destination": "清华大学助理教授，智源学者",
-    "destinationEn": "Assistant Professor at Tsinghua University; BAAI Scholar",
+    "destination": "清华大学，助理教授；智源学者",
+    "destinationEn": "Assistant Professor, Tsinghua University; BAAI Scholar",
     "destinationSource": "#/people/sen-cui"
   },
   {
@@ -1509,8 +1509,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=255619"
       }
     ],
-    "destination": "曾在清华大学汽车安全与节能国家重点实验室从事博士后研究，并任快手研究员",
-    "destinationEn": "Held a postdoctoral position at Tsinghua’s State Key Laboratory of Automotive Safety and Energy and worked as a researcher at Kuaishou",
+    "destination": "清华大学，博士后；快手，研究员",
+    "destinationEn": "Postdoctoral Researcher, Tsinghua University; Researcher, Kuaishou",
     "destinationSource": "https://ieeexplore.ieee.org/abstract/document/10094002/authors"
   },
   {
@@ -1551,8 +1551,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=250865"
       }
     ],
-    "destination": "曾任，合肥工业大学，研究员",
-    "destinationEn": "Former Researcher, Hefei University of Technology",
+    "destination": "合肥工业大学，研究员",
+    "destinationEn": "Researcher, Hefei University of Technology",
     "destinationSource": "https://www.lamda.nju.edu.cn/conf/mla20/poster/07_10_poster.pdf"
   },
   {
@@ -1632,8 +1632,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=242557"
       }
     ],
-    "destination": "曾任，滴滴 AI 实验室，研究员",
-    "destinationEn": "Former Researcher, DiDi AI Labs",
+    "destination": "滴滴 AI 实验室，研究员",
+    "destinationEn": "Researcher, DiDi AI Labs",
     "destinationSource": "https://www.kdd.org/kdd2020/accepted-papers/view/compacteta-a-fast-inference-system-for-travel-time-prediction.html",
     "destinationIdentitySource": "https://scis.scichina.com/cn/2021/SSI-2020-0147.pdf"
   },
@@ -1676,8 +1676,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=225663"
       }
     ],
-    "destination": "北京他山科技，研发副总裁（2026 年资料）",
-    "destinationEn": "Vice President of R&D, Beijing Tashan Technology (2026)",
+    "destination": "北京他山科技，研发副总裁",
+    "destinationEn": "Vice President of R&D, Beijing Tashan Technology",
     "destinationSource": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2026/1016/Pages/bios.aspx"
   },
   {
@@ -1718,8 +1718,8 @@ window.ALUMNI = [
     "url": "https://www.cs.cmu.edu/~minglin/",
     "email": "minglin@cs.cmu.edu",
     "graduation": "2014.07",
-    "destination": "甲骨文云机器人实验室创始科学家、西雅图团队负责人",
-    "destinationEn": "Founding scientist and Seattle site lead at the Oracle Cloud Robotics Laboratory",
+    "destination": "甲骨文云机器人实验室，创始科学家；西雅图团队，负责人",
+    "destinationEn": "Founding Scientist, Oracle Cloud Robotics Laboratory; Head, Seattle Team",
     "period": "2008.09 – 2014.07",
     "periodSource": "https://www.cs.cmu.edu/~minglin/public_files/Ming%20Lin_CV.pdf",
     "destinationSource": "https://minglin-home.github.io/experience/",
@@ -1742,8 +1742,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=221056"
       }
     ],
-    "destination": "曾负责驭势科技自动驾驶视觉感知研发",
-    "destinationEn": "Led visual perception R&D for autonomous driving at UISEE",
+    "destination": "驭势科技，自动驾驶视觉感知研发负责人",
+    "destinationEn": "Head of Autonomous Driving Visual Perception R&D, UISEE",
     "destinationSource": "https://www.bagevent.com/event/1338318"
   },
   {
@@ -1799,8 +1799,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=210209"
       }
     ],
-    "destination": "曾任滴滴出行 Principal Scientist，研究网约车供需预测",
-    "destinationEn": "Served as Principal Scientist at DiDi Chuxing and studied ride-hailing supply and demand forecasting",
+    "destination": "滴滴出行，Principal Scientist",
+    "destinationEn": "Principal Scientist, DiDi Chuxing",
     "destinationSource": "https://zhenghongyu.github.io/doc/2018-Hexagon.pdf"
   },
   {
@@ -1820,8 +1820,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=200530"
       }
     ],
-    "destination": "博士毕业后加入微软亚洲研究院机器学习组",
-    "destinationEn": "Joined the Machine Learning Group at Microsoft Research Asia after earning his doctorate",
+    "destination": "微软亚洲研究院机器学习组，研究员",
+    "destinationEn": "Researcher, Machine Learning Group, Microsoft Research Asia",
     "destinationSource": "https://www.microsoft.com/en-us/research/event/asia-faculty-summit-2014/speakers/"
   },
   {
@@ -1841,8 +1841,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=200562"
       }
     ],
-    "destination": "曾任滴滴 AI 实验室首席算法工程师、时空技术部负责人",
-    "destinationEn": "Led the spatiotemporal technology team as a principal algorithm engineer at DiDi AI Labs",
+    "destination": "滴滴 AI 实验室，首席算法工程师、时空技术部负责人",
+    "destinationEn": "Principal Algorithm Engineer and Head of the Spatiotemporal Technology Department, DiDi AI Labs",
     "destinationSource": "https://cs.bjtu.edu.cn/jdxw/202301159.htm",
     "destinationIdentitySource": "https://illidanlab.github.io/big_traffic/2018/index.html"
   },
@@ -1863,8 +1863,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=200629"
       }
     ],
-    "destination": "快手高级副总裁、可灵 AI 公司 CEO",
-    "destinationEn": "Senior Vice President of Kuaishou; CEO of Kling AI",
+    "destination": "快手，高级副总裁；可灵 AI，CEO",
+    "destinationEn": "Senior Vice President, Kuaishou; CEO, Kling AI",
     "destinationSource": "https://www.jiemian.com/article/15164197.html"
   },
   {
@@ -1908,8 +1908,8 @@ window.ALUMNI = [
     "group": "phdAlumni",
     "name": "宋阳秋",
     "en": "Yangqiu Song",
-    "destination": "香港科技大学副教授、香港科大与微众银行联合实验室联合主任",
-    "destinationEn": "Associate Professor at HKUST and co-director of the HKUST–WeBank Joint Lab",
+    "destination": "香港科技大学，副教授；香港科大与微众银行联合实验室，联合主任",
+    "destinationEn": "Associate Professor, HKUST; Co-Director, HKUST–WeBank Joint Laboratory",
     "url": "https://home.cse.ust.hk/~yqsong/",
     "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=188238",
     "email": "yqsong@cse.ust.hk",
@@ -1954,8 +1954,8 @@ window.ALUMNI = [
     ],
     "url": "https://iopen.nwpu.edu.cn/info/1015/1212.htm",
     "email": "feipingnie@gmail.com",
-    "destination": "西北工业大学教授，入选科睿唯安全球高被引科学家名单",
-    "destinationEn": "Professor at Northwestern Polytechnical University and a Clarivate Highly Cited Researcher",
+    "destination": "西北工业大学，教授；科睿唯安全球高被引科学家",
+    "destinationEn": "Professor, Northwestern Polytechnical University; Clarivate Highly Cited Researcher",
     "destinationSource": "https://iopen.nwpu.edu.cn/info/1329/1213.htm"
   },
   {
@@ -1990,8 +1990,8 @@ window.ALUMNI = [
     "en": "Fei Wang",
     "period": "",
     "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=200937",
-    "destination": "康奈尔大学威尔医学院医学信息学讲席教授、数字健康人工智能研究所创所所长",
-    "destinationEn": "Loeb Professor of Medical Informatics and founding director of the Institute of AI for Digital Health, Weill Cornell Medicine",
+    "destination": "康奈尔大学威尔医学院，医学信息学讲席教授；数字健康人工智能研究所，创所所长",
+    "destinationEn": "Loeb Professor of Medical Informatics, Weill Cornell Medicine; Founding Director, Institute of AI for Digital Health",
     "url": "https://wcm-wanglab.github.io/",
     "email": "few2001@med.cornell.edu",
     "membershipSource": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
@@ -2036,8 +2036,8 @@ window.ALUMNI = [
     "en": "Shiliang Sun",
     "period": "2002.09 – 2007.01",
     "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=156783",
-    "destination": "上海交通大学教授、大数据与人工智能实验室负责人",
-    "destinationEn": "Professor and head of the Pattern Recognition and Machine Learning Research Group, Shanghai Jiao Tong University",
+    "destination": "上海交通大学，教授；大数据与人工智能实验室，负责人",
+    "destinationEn": "Professor, Shanghai Jiao Tong University; Head, Big Data and Artificial Intelligence Laboratory",
     "url": "https://sais.sjtu.edu.cn/faculty/633.html",
     "email": "shiliangsun@gmail.com",
     "membershipSource": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
@@ -2073,8 +2073,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=180003"
       }
     ],
-    "destination": "在上海麦客网络科技参与研发“麦客风”歌声基频提取算法",
-    "destinationEn": "Contributed to vocal pitch extraction for the Maikefeng karaoke platform at Shanghai Maike Network Technology",
+    "destination": "上海麦客网络科技，算法研发",
+    "destinationEn": "Algorithm R&D, Shanghai Maike Network Technology",
     "destinationSource": "https://wxdy.cbpt.cnki.net/portal/journal/portal/client/paper/c785183c1c27e9c90d19ae1d6735cfd4",
     "destinationIdentitySource": "https://labsites.rochester.edu/air/publications/DuanZhang_Separation_TASLP.pdf"
   },
@@ -2119,8 +2119,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=156786"
       }
     ],
-    "destination": "在美国国立卫生研究院临床中心从事医学影像与计算机辅助诊断研究",
-    "destinationEn": "Conducted research on medical imaging and computer-aided diagnosis at the NIH Clinical Center",
+    "destination": "美国国立卫生研究院临床中心，研究员",
+    "destinationEn": "Researcher, NIH Clinical Center",
     "destinationSource": "https://pubmed.ncbi.nlm.nih.gov/22465077/",
     "destinationIdentitySource": "https://linkgroup.hu/shijunwang.php"
   },
@@ -2170,8 +2170,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=183285"
       }
     ],
-    "destination": "曾任浙江万里学院副教授",
-    "destinationEn": "Served as an associate professor at Zhejiang Wanli University",
+    "destination": "浙江万里学院，副教授",
+    "destinationEn": "Associate Professor, Zhejiang Wanli University",
     "destinationSource": "https://ai.nju.edu.cn/zlj/pdf/Neurocomputing-2016-Lin.pdf"
   },
   {
@@ -2211,8 +2211,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=160924"
       }
     ],
-    "destination": "曾任美国 Cogent Systems 研究科学家，从事机器视觉与模式识别研究",
-    "destinationEn": "Worked as a research scientist in machine vision and pattern recognition at Cogent Systems",
+    "destination": "Cogent Systems，研究科学家",
+    "destinationEn": "Research Scientist, Cogent Systems",
     "destinationSource": "https://www.sciencedirect.com/science/article/abs/pii/S0166361505001338"
   },
   {
@@ -2241,8 +2241,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=159623"
       }
     ],
-    "destination": "曾任清华大学南加州校友会会长",
-    "destinationEn": "Served as president of the Tsinghua Alumni Association of Southern California",
+    "destination": "清华大学南加州校友会，会长",
+    "destinationEn": "President, Tsinghua Alumni Association of Southern California",
     "destinationSource": "https://www.tsinghua.org.cn/info/1012/3616.htm"
   },
   {
@@ -2297,7 +2297,7 @@ window.ALUMNI = [
     "source": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
     "title": "出站博士后",
     "titleEn": "Former postdoctoral researcher",
-    "destination": "中国科学院大学教授",
+    "destination": "中国科学院大学，教授",
     "destinationEn": "Professor, University of Chinese Academy of Sciences",
     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131981.html",
     "email": "shiming.xiang@ia.ac.cn",
@@ -2314,8 +2314,8 @@ window.ALUMNI = [
     "source": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
     "title": "出站博士后",
     "titleEn": "Former postdoctoral researcher",
-    "destination": "曾任江西软件职业技术大学校长",
-    "destinationEn": "Served as president of Jiangxi University of Software Professional Technology",
+    "destination": "江西软件职业技术大学，校长",
+    "destinationEn": "President, Jiangxi University of Software Professional Technology",
     "destinationSource": "https://www.jxuspt.com/branch/blockchain/Z04_SZDW/FamousMasters.jsp"
   },
   {
@@ -2338,8 +2338,8 @@ window.ALUMNI = [
     "title": "出站博士后",
     "titleEn": "Former postdoctoral researcher",
     "url": "https://jly.bsu.edu.cn/jstd/fb1bbbc728ae45f19196e038abbc2f83.htm",
-    "destination": "国家体育总局体操运动管理中心副主任（2025 年资料）",
-    "destinationEn": "Deputy Director, Gymnastics Administrative Center, General Administration of Sport of China (2025)",
+    "destination": "国家体育总局体操运动管理中心，副主任",
+    "destinationEn": "Deputy Director, Gymnastics Administrative Center, General Administration of Sport of China",
     "destinationSource": "https://jly.bsu.edu.cn/jstd/fb1bbbc728ae45f19196e038abbc2f83.htm"
   },
   {
