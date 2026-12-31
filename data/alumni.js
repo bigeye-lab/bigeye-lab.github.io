@@ -366,7 +366,10 @@ window.ALUMNI = [
         "thesis": "压缩学习问题研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=204637"
       }
-    ]
+    ],
+    "destination": "华夏基金，研究员",
+    "destinationEn": "Researcher, ChinaAMC",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "xiaoqiang-zhu",
