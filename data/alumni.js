@@ -345,7 +345,10 @@ window.ALUMNI = [
         "thesis": "稀疏优化算法在图像恢复若干问题上的应用与研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=208091"
       }
-    ]
+    ],
+    "destination": "快手，副总裁；可灵 AI，高管",
+    "destinationEn": "Vice President, Kuaishou; Executive, Kling AI",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "jiawei-lu",
