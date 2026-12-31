@@ -14,7 +14,7 @@ const dict = {
   news:['新闻动态','News'], projects:['科研项目','Projects'], albums:['影像相册','Gallery'], search:['全站搜索','Site search']
 };
 const groups = {
-  lead:['负责人','Principal investigator'], faculty:['深圳负责人','Head of BIGEYE Shenzhen'],
+  lead:['负责人','Principal investigator'], faculty:['教师与研究人员','Faculty & researchers'],
   phd:['博士研究生','Doctoral students'], masters:['硕士研究生','Master’s students'],
   postdocAlumni:['出站博士后','Former postdoctoral researchers'],
   phdAlumni:['毕业博士生','Doctoral alumni'], mastersAlumni:['毕业硕士生','Master’s alumni'],
