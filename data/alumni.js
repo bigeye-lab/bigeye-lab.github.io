@@ -381,7 +381,10 @@ window.ALUMNI = [
         "thesis": "支持向量机中相似性度量学习问题及其应用研究",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=203603"
       }
-    ]
+    ],
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "guangyun-chen",
