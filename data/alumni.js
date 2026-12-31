@@ -252,8 +252,8 @@ window.ALUMNI = [
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=239993"
       }
     ],
-    "destination": "加入阿里巴巴集团，著有《自学Python——编程基础、科学计算及数据分析》",
-    "destinationEn": "Joined Alibaba Group and authored a Chinese textbook on Python programming, scientific computing and data analysis",
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
     "destinationSource": "https://cn.linkedin.com/in/jin-li-5617518b/zh-cn",
     "destinationIdentitySource": "https://read.douban.com/contributor/59053/"
   },
