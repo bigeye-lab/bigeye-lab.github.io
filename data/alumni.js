@@ -1616,7 +1616,10 @@ window.ALUMNI = [
         "thesis": "文本图像处理中几何变换校正的模型与应用",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=250509"
       }
-    ]
+    ],
+    "destination": "摩根，研究员",
+    "destinationEn": "Researcher, J.P. Morgan",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "kun-fu",
