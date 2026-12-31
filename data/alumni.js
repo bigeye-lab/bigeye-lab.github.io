@@ -17,7 +17,10 @@ window.ALUMNI = [
         "thesis": "离线与在线数据驱动的印刷电路板质量预测",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=293271"
       }
-    ]
+    ],
+    "destination": "奥蒂玛光学，研究员",
+    "destinationEn": "Researcher, Optima Optical Technology",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "yuhai-song",
@@ -35,7 +38,10 @@ window.ALUMNI = [
         "thesis": "基于比较一致性的分布外样本检测",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=274522"
       }
-    ]
+    ],
+    "destination": "字节跳动，研究员",
+    "destinationEn": "Researcher, ByteDance",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "yulu-wang",
@@ -53,7 +59,10 @@ window.ALUMNI = [
         "thesis": "基于脑电信号的人类射击能力预测",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=268757"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "sheng-jin",
@@ -1460,7 +1469,10 @@ window.ALUMNI = [
         "thesis": "基于深度神经网络的稀疏学习",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=263514"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "runpeng-cui",
@@ -1517,7 +1529,10 @@ window.ALUMNI = [
         "thesis": "基于深度学习的计算听觉场景理解",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=255620"
       }
-    ]
+    ],
+    "destination": "快手，研究员",
+    "destinationEn": "Researcher, Kuaishou",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "dejun-chu",
@@ -1556,7 +1571,10 @@ window.ALUMNI = [
         "thesis": "加速和安全：机器学习问题中随机优化算法的设计和分析",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=250483"
       }
-    ]
+    ],
+    "destination": "阿里巴巴，研究员",
+    "destinationEn": "Researcher, Alibaba Group",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "jian-liang",
@@ -2279,8 +2297,8 @@ window.ALUMNI = [
     "source": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
     "title": "出站博士后",
     "titleEn": "Former postdoctoral researcher",
-    "destination": "中国科学院自动化研究所研究员、中国科学院大学人工智能学院岗位教授",
-    "destinationEn": "Research Professor at the CAS Institute of Automation and professor at the School of Artificial Intelligence, University of Chinese Academy of Sciences",
+    "destination": "中国科学院大学教授",
+    "destinationEn": "Professor, University of Chinese Academy of Sciences",
     "url": "https://ia.cas.cn/rcdw/yjy/202404/t20240425_7131981.html",
     "email": "shiming.xiang@ia.ac.cn",
     "graduation": "2006",
