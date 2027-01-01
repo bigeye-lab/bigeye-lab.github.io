@@ -44,6 +44,27 @@ window.MILESTONES = [
 
 // News paragraphs support links in the form [label](URL).
 window.NEWS = [{
+  id: "etherwm-worldoracle",
+  title: "EtherWM 登顶 WorldOracle 双榜",
+  en: "EtherWM tops both WorldOracle leaderboards",
+  date: "2026-12-17",
+  featured: true,
+  figure: "https://raw.githubusercontent.com/EtherWM/EtherWM.github.io/main/assets/figures/oracle.webp",
+  figureAlt: "EtherWM 在 WorldOracle-Core 和 WorldOracle-Long 榜单上的成绩",
+  figureAltEn: "EtherWM scores on WorldOracle-Core and WorldOracle-Long",
+  summary: "EtherWM 在 AgiBot G2 单视角评测中，以 81.79 和 74.40 分分别登顶 WorldOracle-Core 和 WorldOracle-Long 榜单。",
+  summaryEn: "EtherWM ranked first on the AgiBot G2 single-view WorldOracle-Core (81.79) and WorldOracle-Long (74.40) leaderboards.",
+  paragraphs: [
+    [
+      "2026 年 12 月 17 日，EtherWM 在 WorldOracle 的 AgiBot G2 单视角评测中取得双榜第一：WorldOracle-Core 81.79 分，WorldOracle-Long 74.40 分。",
+      "On December 17, 2026, EtherWM ranked first on both WorldOracle single-view leaderboards for AgiBot G2: 81.79 on Core and 74.40 on Long."
+    ],
+    [
+      "[论文](https://arxiv.org/abs/2612.26939) · [项目主页](https://etherwm.github.io/)",
+      "[Paper](https://arxiv.org/abs/2612.26939) · [Project page](https://etherwm.github.io/)"
+    ]
+  ]
+}, {
   id: "aaai-2027",
   title: "实验室两项研究工作被 AAAI 2027 接收",
   en: "Two BIGEYE research works accepted by AAAI 2027",

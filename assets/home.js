@@ -3,32 +3,35 @@
 let stopSlides, slideIndex=0, userPaused=false;
 const acceptedPaper = paper => ['conference','journal'].includes(paper.type) && !/^(arxiv|biorxiv|medrxiv)$/i.test(paper.venue || '');
 const acceptedPapers = chronological(papers.filter(acceptedPaper));
-const features = acceptedPapers.slice(0, SITE.featuredCount || 5);
+const featuredNews = chronological(news.filter(item => item.featured)).map(item => ({
+  ...item, kind: 'news', zh: item.title, shortEn: item.en
+}));
+const features = [...featuredNews, ...acceptedPapers.slice(0, SITE.featuredCount || 5)];
 const featureTitle = paper => t(paper.zh || paper.title, paper.shortEn || paper.title);
 
 function slidePanel(paper, index) {
-  const authors = Array.isArray(paper.authors) ? paper.authors.join(', ') : paper.authors;
+  const authors = paper.kind === 'news' ? t('实验室研究动态','Lab research highlights') : (Array.isArray(paper.authors) ? paper.authors.join(', ') : paper.authors);
   const artwork = safeURL(paper.figure);
   const active = index === slideIndex;
   return `<div class="research-slide${artwork ? '' : ' no-art'}" data-slide="${index}"${active ? '' : ' inert'}>
     ${artwork ? `<figure class="research-figure"><img src="${artwork}" alt="${e(t(paper.figureAlt || paper.coverAlt, paper.figureAltEn || paper.coverAltEn) || paper.title)}" draggable="false"${active ? ' fetchpriority="high"' : ''}></figure>` : ''}
     <div class="research-copy">
-      <div class="research-meta">${e(paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
+      <div class="research-meta">${e(paper.kind === 'news' ? t('新闻','News') : paper.venue)} <span>/</span> ${e(stamp(paper.date || paper.year))}</div>
       <div class="research-authors">${e(authors)}</div>
       <h1>${e(featureTitle(paper))}</h1>
       <p>${e(summary(paper))}</p>
-      <a class="research-link" href="${href('papers',paper.id)}">${t('阅读论文','Explore paper')} ${icon('next')}</a>
+      <a class="research-link" href="${href(paper.kind === 'news' ? 'news' : 'papers',paper.id)}">${paper.kind === 'news' ? t('阅读新闻','Read news') : t('阅读论文','Explore paper')} ${icon('next')}</a>
     </div>
   </div>`;
 }
 function slideControl(direction, edge = false) {
-  const label = direction === 'prev' ? t('上一篇','Previous paper') : t('下一篇','Next paper');
+  const label = direction === 'prev' ? t('上一条','Previous slide') : t('下一条','Next slide');
   return `<button class="${edge ? 'edge-control' : 'dot-control'} ${direction}" data-step="${direction === 'prev' ? -1 : 1}" aria-label="${label}">${edge ? icon(direction) : '<span aria-hidden="true">'+(direction==='prev'?'◀':'▶')+'</span>'}</button>`;
 }
 function slider() {
   const panels = features.map(slidePanel);
   const dots = features.map((paper,i) => `<button class="slide-dot" data-index="${i}" aria-label="${e((i+1)+' / '+features.length+' · '+featureTitle(paper))}" aria-pressed="${i === slideIndex}"><span></span></button>`).join('');
-  return `<section class="hero" aria-label="${t('最新录用论文','Recent accepted publications')}">
+  return `<section class="hero" aria-label="${t('最新研究进展','Recent research highlights')}">
     <canvas class="hero-ribbons" aria-hidden="true"></canvas>
     <div id="slidepanel">${panels.join('') || `<h1>${t('大眼睛实验室','BIGEYE Laboratory')}</h1>`}</div>
     ${features.length > 1 ? slideControl('prev',true)+slideControl('next',true)+
