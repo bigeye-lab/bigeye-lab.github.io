@@ -12,7 +12,7 @@ function peopleSection(){
  const entries=people.filter(p=>p.group===key);
  const faculty=['lead','faculty'].includes(key);
  let inside;
- if(faculty)inside=entries.map(p=>`<article class="person-profile" id="item-${e(p.id)}"><img src="${safeURL(p.photo)}" alt="${e(name(p))}"><div><div class="kicker">${e(lang==='zh'?p.en:p.name)}</div><h3>${personName(p)}</h3><p class="role">${e(t(p.title,p.titleEn))}</p><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}</div><p>${e(t(p.focus,p.focusEn))}</p><div class="email-line">${mail(p.email)}</div></div></article>`).join('');
+ if(faculty)inside=entries.map(p=>`<article class="person-profile" id="item-${e(p.id)}"><img src="${safeURL(p.photo)}" alt="${e(name(p))}"><div><div class="kicker">${e(lang==='zh'?p.en:p.name)}</div><h3>${personName(p)}</h3><p class="role">${e(t(p.title,p.titleEn))}</p><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}${p.office?'<br>'+e(t(p.office,p.officeEn)):''}</div><p>${e(t(p.focus,p.focusEn))}</p><div class="email-line">${mail(p.email)}</div></div></article>`).join('');
  else {
   const alumni=key.endsWith('Alumni'),intern=key==='intern';
   const degreeAlumni=key==='phdAlumni'||key==='mastersAlumni';
