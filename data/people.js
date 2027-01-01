@@ -36,6 +36,8 @@ window.PEOPLE = [
     "source": "https://sencui-thu.github.io/zh.html",
     "affiliation": "清华大学深圳国际研究生院",
     "affiliationEn": "Tsinghua Shenzhen International Graduate School",
+    "office": "信息大楼 1808",
+    "officeEn": "Room 1808, Information Building",
     "roleSource": "实验室提供"
   },
   {
