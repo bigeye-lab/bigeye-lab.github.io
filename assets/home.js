@@ -171,7 +171,7 @@ function home(){
  const projectRows=chronological(projects).slice(0,4).map(p=>entry(p,'projects',p.date||p.reference||t('项目档案','Project archive')));
  const newsRows=chronological(news).slice(0,10).map(n=>entry(n,'news',stamp(n.date)));
  return slider()+`<div class="wrap home-overview">
- <div id="item-overview" class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室由自动化系张长水教授领衔，在北京、深圳两地开展研究，深圳实验室由崔森负责。','Led by Professor Changshui Zhang of the Department of Automation, BIGEYE operates in Beijing and Shenzhen. Sen Cui leads the Shenzhen laboratory.')}</p></div>
+ <div id="item-overview" class="overview-intro reveal">${sectionTitle('实验室概览','Lab overview')}<p>${t('清华大学大眼睛实验室由自动化系张长水教授领衔。','The BIGEYE Laboratory at Tsinghua University is led by Professor Changshui Zhang of the Department of Automation.')}</p></div>
  ${historyTimeline()}
  <div class="overview-grid" id="item-overview-cards">
  <aside class="faculty-rail reveal"><div class="kicker">FACULTY</div><h3>${t('导师','Faculty')}</h3>${staff.map(p=>`<article><a href="${href('people',p.id)}"><img loading="lazy" src="${safeURL(p.photo)}" alt="${e(name(p))}"></a><div><h4>${personName(p)}</h4><small>${e(t(p.title,p.titleEn))}</small></div><div class="campus-note">${e(t(p.affiliation,p.affiliationEn))}${p.office?'<br>'+e(t(p.office,p.officeEn)):''}</div><p>${e(t(p.focus,p.focusEn))}</p></article>`).join('')}</aside>
