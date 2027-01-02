@@ -1499,7 +1499,10 @@ window.ALUMNI = [
         "thesis": "基于循环卷积神经网络的连续手语识别与动作合成",
         "source": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=256458"
       }
-    ]
+    ],
+    "destination": "滴滴，研究员",
+    "destinationEn": "Researcher, DiDi",
+    "destinationSource": "实验室提供"
   },
   {
     "id": "wenzheng-hu",
@@ -2345,14 +2348,16 @@ window.ALUMNI = [
     "group": "postdocAlumni",
     "name": "袁守龙",
     "en": "Shoulong Yuan",
-    "period": "",
+    "period": "– 2007",
     "source": "https://bigeye.au.tsinghua.edu.cn/oldfriend.html",
     "title": "出站博士后",
     "titleEn": "Former postdoctoral researcher",
     "url": "https://jly.bsu.edu.cn/jstd/fb1bbbc728ae45f19196e038abbc2f83.htm",
     "destination": "国家体育总局体操运动管理中心，副主任",
     "destinationEn": "Deputy Director, Gymnastics Administrative Center, General Administration of Sport of China",
-    "destinationSource": "https://jly.bsu.edu.cn/jstd/fb1bbbc728ae45f19196e038abbc2f83.htm"
+    "destinationSource": "https://jly.bsu.edu.cn/jstd/fb1bbbc728ae45f19196e038abbc2f83.htm",
+    "graduation": "2007",
+    "periodSource": "https://www.jmu.edu.cn/info/1044/12561.htm"
   },
   {
     "id": "yalin-zheng",
